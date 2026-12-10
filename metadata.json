@@ -1,0 +1,6 @@
+{
+  "name": "OASIS FINTECH HOLDINGS LTD",
+  "description": "Institutional treasury planning, cash and liquidity management, and holding company operations established in Abu Dhabi Global Market (ADGM).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
