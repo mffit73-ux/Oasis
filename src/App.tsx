@@ -4,30 +4,23 @@
  */
 
 import { MotionConfig } from 'motion/react';
-import { useEffect, useState } from 'react';
 import { AdgmPresenceSection } from './components/AdgmPresenceSection';
 import { ContactSection } from './components/ContactSection';
 import { CorePillarsSection } from './components/CorePillarsSection';
 import { Footer } from './components/Footer';
 import { HeroSection } from './components/HeroSection';
 import { Navbar } from './components/Navbar';
-import { Language, TRANSLATIONS } from './i18n/translations';
+import { useLanguage } from './hooks/useLanguage';
+import { TRANSLATIONS } from './i18n/translations';
+
+const HOME_META = {
+  en: TRANSLATIONS.en.meta,
+  ar: TRANSLATIONS.ar.meta,
+};
 
 export default function App() {
-  const [lang, setLang] = useState<Language>('en');
+  const [lang, setLang] = useLanguage(HOME_META);
   const t = TRANSLATIONS[lang];
-
-  useEffect(() => {
-    const dir = lang === 'ar' ? 'rtl' : 'ltr';
-    document.documentElement.lang = lang;
-    document.documentElement.dir = dir;
-    document.title = t.meta.title;
-
-    const metaDescription = document.querySelector('meta[name="description"]');
-    if (metaDescription) {
-      metaDescription.setAttribute('content', t.meta.description);
-    }
-  }, [lang, t.meta.description, t.meta.title]);
 
   return (
     <MotionConfig reducedMotion="user">

@@ -3,20 +3,29 @@ import { AnimatePresence, motion } from 'motion/react';
 import { useState } from 'react';
 import { Language, TranslationContent } from '../i18n/translations';
 
+export type SitePage = 'home' | 'team';
+
+export const TEAM_PAGE_PATH = '/team/';
+
 interface NavbarProps {
   lang: Language;
   onChangeLang: (lang: Language) => void;
   t: TranslationContent['nav'];
+  currentPage?: SitePage;
 }
 
-export function Navbar({ lang, onChangeLang, t }: NavbarProps) {
+export function Navbar({ lang, onChangeLang, t, currentPage = 'home' }: NavbarProps) {
   const [mobileOpen, setMobileOpen] = useState(false);
 
+  // Section links scroll in place on the home page and go back to it from other pages.
+  const homePrefix = currentPage === 'home' ? '' : '/';
+
   const navLinks = [
-    { href: '#activities', label: t.activities },
-    { href: '#adgm-presence', label: t.adgm },
-    { href: '#governance', label: t.governance },
-    { href: '#contact', label: t.contact },
+    { href: `${homePrefix}#activities`, label: t.activities, current: false },
+    { href: `${homePrefix}#adgm-presence`, label: t.adgm, current: false },
+    { href: `${homePrefix}#governance`, label: t.governance, current: false },
+    { href: TEAM_PAGE_PATH, label: t.team, current: currentPage === 'team' },
+    { href: `${homePrefix}#contact`, label: t.contact, current: false },
   ];
 
   const handleNavClick = () => {
@@ -28,7 +37,7 @@ export function Navbar({ lang, onChangeLang, t }: NavbarProps) {
       <div className="mx-auto flex h-[150px] max-w-7xl items-center justify-between gap-4 px-4 sm:px-6 lg:gap-8 lg:px-8">
         {/* Zone 1: Prominent Company Logo */}
         <a
-          href="#top"
+          href={currentPage === 'home' ? '#top' : '/'}
           aria-label={t.homeLabel}
           className="flex shrink-0 items-center py-1.5 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#C8A96E]"
         >
@@ -42,17 +51,14 @@ export function Navbar({ lang, onChangeLang, t }: NavbarProps) {
         {/* Zone 2: Concise Single-Line Navigation Links */}
         <nav
           aria-label="Primary"
-          className="hidden items-center gap-8 font-[Georgia] text-[17px] font-medium text-[#0B0F17]/75 lg:flex"
+          className="hidden items-center gap-8 font-[Georgia] text-[17px] font-medium text-[#0B0F17]/75 xl:flex"
         >
-          {navLinks.map((link, index) => (
+          {navLinks.map((link) => (
             <a
               key={link.href}
               href={link.href}
-              className={`nav-link-underline shrink-0 whitespace-nowrap py-1 text-[#0B0F17]/80 transition-colors duration-150 hover:text-[#0B0F17] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#C8A96E] ${
-                index === 0
-                  ? 'h-[31px] w-[109px] font-[Georgia] text-[17px] leading-[20px] font-normal'
-                  : ''
-              }`}
+              aria-current={link.current ? 'page' : undefined}
+              className="nav-link-underline shrink-0 whitespace-nowrap py-1 text-[#0B0F17]/80 transition-colors duration-150 hover:text-[#0B0F17] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#C8A96E]"
             >
               {link.label}
             </a>
@@ -60,7 +66,7 @@ export function Navbar({ lang, onChangeLang, t }: NavbarProps) {
         </nav>
 
         {/* Zone 3: Language Switcher + Primary CTA */}
-        <div className="hidden shrink-0 items-center gap-3.5 lg:flex">
+        <div className="hidden shrink-0 items-center gap-3.5 xl:flex">
           <div
             role="group"
             aria-label="Language switcher"
@@ -93,7 +99,7 @@ export function Navbar({ lang, onChangeLang, t }: NavbarProps) {
           </div>
 
           <a
-            href="#contact"
+            href={`${homePrefix}#contact`}
             className="inline-flex min-h-[42px] shrink-0 items-center justify-center whitespace-nowrap rounded border border-[#0B0F17] bg-[#0B0F17] px-5 py-2 text-xs font-semibold tracking-wide text-[#F7F5F0] transition-colors duration-150 hover:border-[#C8A96E] hover:bg-[#161D2B] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#C8A96E]"
           >
             {t.cta}
@@ -101,7 +107,7 @@ export function Navbar({ lang, onChangeLang, t }: NavbarProps) {
         </div>
 
         {/* Mobile Controls */}
-        <div className="flex items-center gap-2 lg:hidden">
+        <div className="flex items-center gap-2 xl:hidden">
           <div
             role="group"
             aria-label="Language switcher"
@@ -149,7 +155,7 @@ export function Navbar({ lang, onChangeLang, t }: NavbarProps) {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -8 }}
             transition={{ duration: 0.18, ease: [0.16, 1, 0.3, 1] }}
-            className="border-t border-[#0B0F17]/10 bg-[#F7F5F0] px-4 pb-6 pt-4 shadow-xl lg:hidden"
+            className="border-t border-[#0B0F17]/10 bg-[#F7F5F0] px-4 pb-6 pt-4 shadow-xl xl:hidden"
           >
             <nav aria-label="Mobile Navigation" className="flex flex-col gap-1">
               {navLinks.map((link) => (
@@ -157,7 +163,12 @@ export function Navbar({ lang, onChangeLang, t }: NavbarProps) {
                   key={link.href}
                   href={link.href}
                   onClick={handleNavClick}
-                  className="flex min-h-[44px] items-center rounded px-3 text-sm font-medium text-[#0B0F17]/85 transition-colors hover:bg-[#EFECE4] hover:text-[#0B0F17]"
+                  aria-current={link.current ? 'page' : undefined}
+                  className={`flex min-h-[44px] items-center rounded px-3 text-sm font-medium transition-colors hover:bg-[#EFECE4] hover:text-[#0B0F17] ${
+                    link.current
+                      ? 'bg-[#EFECE4] text-[#0B0F17]'
+                      : 'text-[#0B0F17]/85'
+                  }`}
                 >
                   {link.label}
                 </a>
@@ -198,7 +209,7 @@ export function Navbar({ lang, onChangeLang, t }: NavbarProps) {
               </div>
 
               <a
-                href="#contact"
+                href={`${homePrefix}#contact`}
                 onClick={handleNavClick}
                 className="flex min-h-[44px] w-full items-center justify-center rounded bg-[#0B0F17] px-4 py-2.5 text-sm font-semibold text-[#F7F5F0] transition-colors hover:bg-[#161D2B]"
               >

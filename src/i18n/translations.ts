@@ -24,6 +24,7 @@ export interface TranslationContent {
     activities: string;
     adgm: string;
     governance: string;
+    team: string;
     contact: string;
     cta: string;
     langToggleAria: string;
@@ -118,6 +119,23 @@ export interface TranslationContent {
       };
     };
   };
+  team: {
+    meta: {
+      title: string;
+      description: string;
+    };
+    kicker: string;
+    title: string;
+    intro: string;
+    imageAlt: string;
+    portraitAlt: string;
+    linkedinLabel: string;
+    emailLabel: string;
+    ctaKicker: string;
+    ctaTitle: string;
+    ctaBody: string;
+    ctaButton: string;
+  };
   footer: {
     entityName: string;
     summary: string;
@@ -143,6 +161,7 @@ export const TRANSLATIONS: Record<Language, TranslationContent> = {
       activities: 'Core Activities',
       adgm: 'ADGM Presence',
       governance: 'Governance',
+      team: 'Meet the Team',
       contact: 'Contact',
       cta: 'Corporate Inquiry',
       langToggleAria: 'Switch language to Arabic',
@@ -366,6 +385,27 @@ export const TRANSLATIONS: Record<Language, TranslationContent> = {
         },
       },
     },
+    team: {
+      meta: {
+        title: 'Meet the Team | OASIS FINTECH HOLDINGS LTD',
+        description:
+          'The founders and management team of OASIS FINTECH HOLDINGS LTD: a proven team that built, scaled and exited consumer lending businesses across 12 markets.',
+      },
+      kicker: 'Leadership',
+      title: 'Meet the Team',
+      intro:
+        'The founders and senior leadership behind OASIS FINTECH HOLDINGS LTD bring a record of building, scaling and exiting consumer lending businesses across Europe, the Middle East, Asia and Latin America.',
+      imageAlt:
+        'Twilight skyline of financial towers along the Al Reem Island waterfront in Abu Dhabi',
+      portraitAlt: 'Portrait of',
+      linkedinLabel: 'LinkedIn',
+      emailLabel: 'Email',
+      ctaKicker: 'Institutional Correspondence',
+      ctaTitle: 'Speak with our team',
+      ctaBody:
+        'For banking counterparties, institutional partners and formal corporate correspondence, contact our desk in ADGM.',
+      ctaButton: 'Corporate Inquiry',
+    },
     footer: {
       entityName: 'OASIS FINTECH HOLDINGS LTD',
       summary:
@@ -391,6 +431,7 @@ export const TRANSLATIONS: Record<Language, TranslationContent> = {
       activities: 'الأنشطة الأساسية',
       adgm: 'التواجد في ADGM',
       governance: 'الحوكمة',
+      team: 'فريق العمل',
       contact: 'التواصل',
       cta: 'استفسار مؤسسي',
       langToggleAria: 'تبديل اللغة إلى الإنجليزية',
@@ -607,6 +648,26 @@ export const TRANSLATIONS: Record<Language, TranslationContent> = {
           resetLabel: 'إرسال استفسار آخر',
         },
       },
+    },
+    team: {
+      meta: {
+        title: 'فريق العمل | أويسيس فينتك هولدينجز ليمتد',
+        description:
+          'المؤسسون وفريق الإدارة في أويسيس فينتك هولدينجز ليمتد: فريق أثبت كفاءته في تأسيس شركات الإقراض الاستهلاكي وتوسيعها والتخارج منها في 12 سوقاً.',
+      },
+      kicker: 'القيادة',
+      title: 'تعرّف على فريق العمل',
+      intro:
+        'يمتلك مؤسسو أويسيس فينتك هولدينجز ليمتد وقيادتها العليا سجلاً حافلاً في تأسيس شركات الإقراض الاستهلاكي وتوسيعها والتخارج منها في أوروبا والشرق الأوسط وآسيا وأمريكا اللاتينية.',
+      imageAlt: 'أفق الأبراج المالية على الواجهة البحرية لجزيرة الريم في أبوظبي وقت الغسق',
+      portraitAlt: 'صورة',
+      linkedinLabel: 'لينكدإن',
+      emailLabel: 'البريد الإلكتروني',
+      ctaKicker: 'المراسلات المؤسسية',
+      ctaTitle: 'تواصل مع فريقنا',
+      ctaBody:
+        'للمصارف والمؤسسات النظيرة والشركاء المؤسسيين والمراسلات الرسمية، يرجى التواصل مع مكتبنا في سوق أبوظبي العالمي.',
+      ctaButton: 'استفسار مؤسسي',
     },
     footer: {
       entityName: 'أويسيس فينتك هولدينجز ليمتد',

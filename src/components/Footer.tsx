@@ -1,18 +1,23 @@
 import { Mail } from 'lucide-react';
 import { CORPORATE_EMAIL } from '../config/corporate';
 import { TranslationContent } from '../i18n/translations';
+import { SitePage, TEAM_PAGE_PATH } from './Navbar';
 
 interface FooterProps {
   t: TranslationContent['footer'];
   nav: TranslationContent['nav'];
+  currentPage?: SitePage;
 }
 
-export function Footer({ t, nav }: FooterProps) {
+export function Footer({ t, nav, currentPage = 'home' }: FooterProps) {
+  const homePrefix = currentPage === 'home' ? '' : '/';
+
   const links = [
-    { href: '#activities', label: nav.activities },
-    { href: '#adgm-presence', label: nav.adgm },
-    { href: '#governance', label: nav.governance },
-    { href: '#contact', label: nav.contact },
+    { href: `${homePrefix}#activities`, label: nav.activities },
+    { href: `${homePrefix}#adgm-presence`, label: nav.adgm },
+    { href: `${homePrefix}#governance`, label: nav.governance },
+    { href: TEAM_PAGE_PATH, label: nav.team },
+    { href: `${homePrefix}#contact`, label: nav.contact },
   ];
 
   return (
@@ -21,7 +26,11 @@ export function Footer({ t, nav }: FooterProps) {
         <div className="grid gap-10 lg:grid-cols-12">
           {/* Prominent Company Logo & Entity Summary */}
           <div className="lg:col-span-4">
-            <a href="#top" aria-label={nav.homeLabel} className="inline-block py-1">
+            <a
+              href={currentPage === 'home' ? '#top' : '/'}
+              aria-label={nav.homeLabel}
+              className="inline-block py-1"
+            >
               <img
                 src="/assets/aistudio/Oasis_Logo__1__16564692.png"
                 alt="OASIS FINTECH HOLDINGS LTD"
