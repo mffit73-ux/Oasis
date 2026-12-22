@@ -1,5 +1,6 @@
 import { Check } from 'lucide-react';
 import { motion } from 'motion/react';
+import { IMAGES } from '../config/images';
 import { TranslationContent } from '../i18n/translations';
 import { EditorialImage } from './EditorialImage';
 
@@ -7,10 +8,10 @@ interface CorePillarsSectionProps {
   t: TranslationContent['pillars'];
 }
 
-const PILLAR_IMAGES: Record<'planning' | 'liquidity' | 'holding', string> = {
-  planning: '/src/assets/images/pillar_treasury_planning_1796890348405.jpg',
-  liquidity: '/src/assets/images/pillar_cash_liquidity_1796890348327.jpg',
-  holding: '/src/assets/images/pillar_holding_activities_1796890348384.jpg',
+export const PILLAR_IMAGES: Record<'planning' | 'liquidity' | 'holding', string> = {
+  planning: IMAGES.boardroom,
+  liquidity: IMAGES.tower,
+  holding: IMAGES.atrium,
 };
 
 export function CorePillarsSection({ t }: CorePillarsSectionProps) {

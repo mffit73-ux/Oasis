@@ -25,7 +25,7 @@ export const en: TranslationContent = {
     subheadline:
       'OASIS FINTECH HOLDINGS LTD anchors disciplined treasury planning, cash and liquidity management, and holding company governance from Sky Tower on Al Reem Island, Abu Dhabi.',
     primaryCta: 'Corporate Inquiry',
-    secondaryCta: 'Explore Core Activities',
+    secondaryCta: 'See What We Do',
     directEmailLabel: 'Direct Desk',
     facts: [
       {
@@ -44,34 +44,40 @@ export const en: TranslationContent = {
     imageAlt:
       'Contemporary glass financial towers along the Al Reem Island waterfront in Abu Dhabi at twilight',
   },
-  overview: {
-    kicker: 'At a Glance',
-    title: 'Lending expertise with institutional discipline',
+  home: {
+    services: {
+      kicker: 'What We Do',
+      title: 'We run lending from the first policy to the final settlement',
+      intro:
+        'Licensed banks and financial institutions work with us to offer credit without building a lending operation of their own.',
+      linkLabel: 'See how it works',
+      lendingTitle: 'Lending as a Service',
+      lendingBody:
+        'We set up the policies, assess every application, and look after each loan until it is settled.',
+      scoringTitle: 'Credit Scoring Services',
+      scoringBody:
+        'Our decision engine assesses, prices and segments customers, as part of our lending service or on its own.',
+    },
+    activities: {
+      kicker: 'Core Activities',
+      title: 'The financial discipline behind the lending',
+      intro:
+        'Careful planning, well-managed liquidity and long-term ownership keep the company steady.',
+      linkLabel: 'Explore our core activities',
+    },
+  },
+  leadership: {
+    kicker: 'Leadership',
+    title: 'Led by people who have built lending businesses before',
     intro:
-      'Find out how we support licensed lenders, how we run our treasury and holding activities, and who leads the company.',
-    linkLabel: 'Read more',
-    cards: [
-      {
-        page: 'whatWeDo',
-        title: 'What We Do',
-        body: 'Lending as a service and credit scoring for licensed banks and financial institutions.',
-      },
-      {
-        page: 'activities',
-        title: 'Core Activities',
-        body: 'Treasury planning, cash and liquidity management, and holding company activities.',
-      },
-      {
-        page: 'governance',
-        title: 'ADGM & Governance',
-        body: 'Our registered presence in Abu Dhabi Global Market and the principles we operate by.',
-      },
-      {
-        page: 'team',
-        title: 'Meet the Team',
-        body: 'The founders and senior leaders behind the company.',
-      },
-    ],
+      'Our founders and senior leaders have started, grown and sold consumer lending businesses across Europe, the Middle East, Asia and Latin America.',
+    linkLabel: 'Meet the team',
+  },
+  location: {
+    kicker: 'Where We Are',
+    title: 'Sky Tower, Al Reem Island',
+    body: 'Our registered office is in Abu Dhabi Global Market, the international financial centre in the capital of the UAE.',
+    mapLabel: 'Open in Google Maps',
   },
   whatWeDo: {
     meta: {
@@ -82,56 +88,123 @@ export const en: TranslationContent = {
     kicker: 'Our Services',
     title: 'What We Do',
     intro:
-      'We help licensed banks and financial institutions offer digital lending. We bring the scoring, the technology and the day-to-day credit operations, and our partners bring the licence.',
+      'We take care of lending for licensed banks and financial institutions. We set up the policies, make the credit decisions with our own engine, and manage every loan until it is settled.',
     lending: {
       title: 'Lending as a Service',
       intro:
-        'A ready-made lending operation that a licensed partner can offer to its own customers without building one from scratch.',
-      stepsTitle: 'How it works',
+        'A complete lending operation, run by us from the first policy to the final settlement. Our partners offer credit to their customers, and we do the work behind it.',
+      stepsTitle: 'From policy to settlement',
       steps: [
         {
-          title: 'Set up the product',
-          body: 'We agree the loan sizes, terms and eligibility rules with our partner, in line with its credit policy and the regulations it follows.',
+          title: 'We set up the policies',
+          body: 'We write the credit, pricing and collections policies that the lending will run on, in line with the regulations our partner follows.',
         },
         {
-          title: 'Receive the application',
-          body: 'Customers apply through a digital channel, which connects to our platform by API.',
+          title: 'We design the product',
+          body: 'We define the loan amounts, the terms and who can apply, so the product suits the customers it is made for.',
         },
         {
-          title: 'Assess the credit risk',
-          body: 'Each application goes through the eligibility rules and the credit score before a decision is returned.',
+          title: 'We receive the applications',
+          body: 'Customers apply through a digital channel that connects to our platform by API.',
         },
         {
-          title: 'Service the loan',
-          body: 'We support repayments, customer reminders and collections until the loan is closed, following our partner’s policies and the law.',
+          title: 'Our engine makes the decision',
+          body: 'Our decision engine assesses each customer, places them in a segment, sets the price and limit, and returns a decision.',
+        },
+        {
+          title: 'We manage the loan',
+          body: 'Our licensed partner provides the financing, and we keep track of every repayment, reminder and change along the way.',
+        },
+        {
+          title: 'We see it through to settlement',
+          body: 'We follow up late payments fairly and stay with each loan until it is fully settled and closed.',
         },
       ],
-      includedTitle: 'What our partners get',
+      includedTitle: 'What is included',
       included: [
-        'Credit product design and policy support',
-        'A lending platform that connects by API',
-        'Automated credit decisions',
-        'Repayment follow-up and collections support',
-        'Portfolio and performance reporting',
-        'A team with experience in consumer lending across several markets',
+        {
+          title: 'Policies',
+          body: 'Credit, pricing and collections policies, written and kept up to date.',
+        },
+        {
+          title: 'Platform',
+          body: 'A lending platform that connects to your systems by API.',
+        },
+        {
+          title: 'Decisions',
+          body: 'Automated credit decisions, with the reasons recorded.',
+        },
+        {
+          title: 'Servicing',
+          body: 'Repayment schedules, reminders and account changes.',
+        },
+        {
+          title: 'Collections',
+          body: 'Follow-up on late payments, in line with the policy and the law.',
+        },
+        {
+          title: 'Reporting',
+          body: 'Regular reports on how the portfolio is performing.',
+        },
+      ],
+    },
+    engine: {
+      title: 'Our Decision Engine',
+      intro:
+        'State-of-the-art technology at the centre of everything we do. It turns what we know about an applicant into a fair, consistent decision.',
+      inputsTitle: 'What it looks at',
+      inputs: [
+        'Credit bureau report',
+        'Income and employment',
+        'Application details',
+        'Repayment history',
+      ],
+      coreLabel: 'Decision engine',
+      outputsTitle: 'What it returns',
+      outputs: ['Risk grade', 'Customer segment', 'Price', 'Credit limit', 'Decision'],
+      capabilities: [
+        {
+          title: 'Assesses',
+          body: 'Checks eligibility and affordability, and scores the risk of every application.',
+        },
+        {
+          title: 'Prices',
+          body: 'Sets a price that reflects the risk, within the limits of the policy and the regulations.',
+        },
+        {
+          title: 'Segments',
+          body: 'Groups customers by risk and behaviour, so each one gets a suitable offer.',
+        },
+        {
+          title: 'Sets limits',
+          body: 'Works out how much a customer can borrow and afford to repay.',
+        },
+        {
+          title: 'Decides',
+          body: 'Approves, declines or refers each application, and records the reasons.',
+        },
+        {
+          title: 'Learns',
+          body: 'Compares its scores with actual repayments, so we can keep improving the model.',
+        },
       ],
     },
     scoring: {
       title: 'Credit Scoring Services',
       intro:
-        'A scoring model and decision engine that we develop, put in place and manage. Partners can use it as part of our lending service or with their own lending process.',
+        'Already lending? You can use our scoring and decision engine with your own process, without handing over the rest.',
       items: [
         {
           title: 'Scorecard design',
-          body: 'We build a scorecard around the partner’s product, customers and appetite for risk, with clear reasons behind every point.',
+          body: 'We build a scorecard around your product, your customers and your appetite for risk, with a clear reason behind every point.',
         },
         {
           title: 'Data assessment',
-          body: 'We bring together credit bureau reports, income and employment details to form one view of each applicant.',
+          body: 'We bring credit bureau, income and employment details together into one view of each applicant.',
         },
         {
-          title: 'Decision engine',
-          body: 'The engine applies the eligibility rules, the score and the limits in the same way to every application.',
+          title: 'Integration',
+          body: 'Your system sends us an application by API, and our engine returns the score and the decision.',
         },
         {
           title: 'Monitoring and tuning',
@@ -141,21 +214,49 @@ export const en: TranslationContent = {
     },
     roles: {
       title: 'Who does what',
-      intro:
-        'Every partnership rests on a clear split between the licensed institution and the services we provide.',
+      intro: 'The licensed institution and Oasis each have a clear role in every partnership.',
       partnerTitle: 'Our licensed partner',
       partner: [
         'Provides the financing to customers under its own licence',
-        'Owns and approves the credit policy',
+        'Approves the policies before lending begins',
         'Carries out the regulated banking services',
       ],
       oasisTitle: 'Oasis',
       oasis: [
-        'Develops and manages the scoring model and decision engine',
-        'Runs the lending platform and credit operations',
-        'Reports on how the portfolio performs',
+        'Sets up the credit, pricing and collections policies',
+        'Assesses, prices and segments customers with its decision engine',
+        'Manages each loan until settlement and reports on the portfolio',
       ],
       note: 'OASIS FINTECH HOLDINGS LTD is not a bank and does not take deposits. Regulated financial services are provided by our licensed partners.',
+    },
+    faq: {
+      title: 'Common questions',
+      items: [
+        {
+          title: 'Who can work with Oasis?',
+          body: 'Banks and financial institutions that hold a licence to provide credit.',
+        },
+        {
+          title: 'Can we use the credit scoring on its own?',
+          body: 'Yes. The scoring model and decision engine can work with your own lending process, without the full lending service.',
+        },
+        {
+          title: 'Who sets the credit policy?',
+          body: 'We prepare the policies, and the licensed partner approves them before lending begins.',
+        },
+        {
+          title: 'How does it connect to our systems?',
+          body: 'Through an API. Your application sends us the details, and our platform returns the decision.',
+        },
+        {
+          title: 'What happens when a customer pays late?',
+          body: 'We remind the customer and follow up in line with the collections policy and the law, until the loan is settled.',
+        },
+        {
+          title: 'Can I apply to Oasis for a loan?',
+          body: 'No. Customers apply through our licensed partners, who provide the financing.',
+        },
+      ],
     },
     ctaTitle: 'Talk to us about lending or credit scoring',
     ctaBody:
@@ -226,6 +327,28 @@ export const en: TranslationContent = {
         imageCaption: 'Fig. 03 — Institutional Holding Company Activities',
       },
     ],
+    flow: {
+      title: 'How the three work together',
+      intro: 'Each activity feeds the next, so funding is planned, available and accounted for.',
+      steps: [
+        {
+          title: 'Plan',
+          body: 'We forecast cash flows and obligations over several time horizons.',
+        },
+        {
+          title: 'Fund',
+          body: 'We match funding to those obligations and keep reserves in place.',
+        },
+        {
+          title: 'Monitor',
+          body: 'We watch cash positions and counterparty exposure across the group.',
+        },
+        {
+          title: 'Report',
+          body: 'We bring the results together at holding level and feed them into the next plan.',
+        },
+      ],
+    },
   },
   adgm: {
     meta: {
@@ -367,6 +490,27 @@ export const en: TranslationContent = {
         sentToLabel: `Routed to ${CORPORATE_EMAIL}`,
         resetLabel: 'Submit Another Inquiry',
       },
+    },
+    topics: {
+      title: 'What you can ask us about',
+      items: [
+        {
+          title: 'Lending as a service',
+          body: 'Offering credit to your customers, with Oasis running the operation.',
+        },
+        {
+          title: 'Credit scoring',
+          body: 'Using our scoring model and decision engine with your own process.',
+        },
+        {
+          title: 'Banking and treasury',
+          body: 'Banking relationships, liquidity and institutional counterparties.',
+        },
+        {
+          title: 'Corporate matters',
+          body: 'Holding company, governance and formal correspondence.',
+        },
+      ],
     },
   },
   team: {

@@ -1,5 +1,7 @@
 export const CORPORATE_EMAIL = "info@oasisfintech.ae";
 export const FORMSPREE_ENDPOINT = "https://formspree.io/f/xkjbokwy";
+export const OFFICE_MAP_URL =
+  "https://www.google.com/maps/search/?api=1&query=Sky+Tower+Al+Reem+Island+Abu+Dhabi";
 
 export const REGISTERED_OFFICE = {
   entityName: "OASIS FINTECH HOLDINGS LTD",

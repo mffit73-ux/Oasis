@@ -1,4 +1,4 @@
-@import "tailwindcss";
+@import 'tailwindcss';
 
 @layer base {
   :root {
@@ -68,4 +68,86 @@
 
 .nav-link-underline[aria-current='page'] {
   color: #0b0f17;
+}
+
+/* Decision engine diagram: dots travel along the connector, the ring turns slowly */
+.engine-flow {
+  position: relative;
+  background-color: rgb(200 169 110 / 0.35);
+}
+
+.engine-flow::after {
+  content: '';
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background-color: #c8a96e;
+  box-shadow: 0 0 12px 3px rgb(200 169 110 / 0.55);
+  inset-inline-start: calc(50% - 4px);
+  top: 0;
+  animation: engine-flow-down 2.4s ease-in-out infinite;
+}
+
+.engine-flow-late::after {
+  animation-delay: 1.2s;
+}
+
+@keyframes engine-flow-down {
+  0% {
+    top: -4px;
+    opacity: 0;
+  }
+  20%,
+  80% {
+    opacity: 1;
+  }
+  100% {
+    top: calc(100% - 4px);
+    opacity: 0;
+  }
+}
+
+@keyframes engine-flow-across {
+  0% {
+    inset-inline-start: -4px;
+    opacity: 0;
+  }
+  20%,
+  80% {
+    opacity: 1;
+  }
+  100% {
+    inset-inline-start: calc(100% - 4px);
+    opacity: 0;
+  }
+}
+
+@media (min-width: 64rem) {
+  .engine-flow::after {
+    top: calc(50% - 4px);
+    inset-inline-start: 0;
+    animation-name: engine-flow-across;
+  }
+}
+
+.engine-ring {
+  animation: engine-ring 18s linear infinite;
+}
+
+@keyframes engine-ring {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .engine-flow::after,
+  .engine-ring {
+    animation: none;
+  }
+
+  .engine-flow::after {
+    display: none;
+  }
 }

@@ -2,6 +2,7 @@ import { Linkedin, Mail } from 'lucide-react';
 import { motion } from 'motion/react';
 import { useState } from 'react';
 import { ContactCta } from '../components/ContactCta';
+import { LocationBand } from '../components/LocationBand';
 import { PageHeader } from '../components/PageHeader';
 import { PageLayout } from '../components/PageLayout';
 import { SectionHeader } from '../components/SectionHeader';
@@ -256,6 +257,7 @@ export function TeamPage() {
         <>
           <PageHeader kicker={t.team.kicker} title={t.team.title} intro={t.team.intro} />
           <TeamContent t={t} lang={lang} />
+          <LocationBand t={t.location} address={t.footer.addressShort} />
           <ContactCta t={t.cta} lang={lang} />
         </>
       )}

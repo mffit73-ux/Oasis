@@ -2,6 +2,7 @@ import { ArrowLeft, ArrowRight, Mail } from 'lucide-react';
 import { motion, useReducedMotion, useScroll, useTransform } from 'motion/react';
 import { useRef } from 'react';
 import { CORPORATE_EMAIL } from '../config/corporate';
+import { IMAGES } from '../config/images';
 import { PAGE_PATHS } from '../config/navigation';
 import { Language, TranslationContent } from '../i18n/translations';
 import { EditorialImage } from './EditorialImage';
@@ -36,7 +37,7 @@ export function HeroSection({ t, lang }: HeroSectionProps) {
         aria-hidden="true"
       >
         <EditorialImage
-          src="/src/assets/images/hero_abu_dhabi_skyline_1796890346673.jpg"
+          src={IMAGES.skyline}
           alt={t.imageAlt}
           className="h-full w-full object-cover object-center opacity-55"
         />
@@ -105,7 +106,7 @@ export function HeroSection({ t, lang }: HeroSectionProps) {
             </a>
 
             <a
-              href={PAGE_PATHS.activities}
+              href={PAGE_PATHS.whatWeDo}
               className="inline-flex min-h-[48px] shrink-0 items-center justify-center whitespace-nowrap rounded border border-[#F7F5F0]/30 bg-[#0B0F17]/50 px-6 py-3 text-sm font-medium text-[#F7F5F0] backdrop-blur-xs transition-colors duration-150 hover:border-[#C8A96E] hover:bg-[#0B0F17]/80 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#C8A96E]"
             >
               {t.secondaryCta}

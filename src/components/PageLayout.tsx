@@ -1,5 +1,5 @@
 import { MotionConfig } from 'motion/react';
-import { ReactNode } from 'react';
+import { ReactNode, useEffect } from 'react';
 import { SitePage } from '../config/navigation';
 import { useLanguage } from '../hooks/useLanguage';
 import { Language, PageMeta, TRANSLATIONS, TranslationContent } from '../i18n/translations';
@@ -19,6 +19,14 @@ export function PageLayout({ page, getMeta, children }: PageLayoutProps) {
     ar: getMeta(TRANSLATIONS.ar),
   });
   const t = TRANSLATIONS[lang];
+
+  // The page is drawn after the browser looks for the #section in the address, so scroll there now.
+  useEffect(() => {
+    const id = window.location.hash.slice(1);
+    if (id) {
+      document.getElementById(id)?.scrollIntoView();
+    }
+  }, []);
 
   return (
     <MotionConfig reducedMotion="user">

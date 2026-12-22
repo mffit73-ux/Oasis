@@ -49,16 +49,35 @@ export interface TranslationContent {
     }[];
     imageAlt: string;
   };
-  overview: {
+  home: {
+    services: {
+      kicker: string;
+      title: string;
+      intro: string;
+      linkLabel: string;
+      lendingTitle: string;
+      lendingBody: string;
+      scoringTitle: string;
+      scoringBody: string;
+    };
+    activities: {
+      kicker: string;
+      title: string;
+      intro: string;
+      linkLabel: string;
+    };
+  };
+  leadership: {
     kicker: string;
     title: string;
     intro: string;
     linkLabel: string;
-    cards: {
-      page: 'whatWeDo' | 'activities' | 'governance' | 'team';
-      title: string;
-      body: string;
-    }[];
+  };
+  location: {
+    kicker: string;
+    title: string;
+    body: string;
+    mapLabel: string;
   };
   whatWeDo: {
     meta: PageMeta;
@@ -71,7 +90,17 @@ export interface TranslationContent {
       stepsTitle: string;
       steps: ServiceItem[];
       includedTitle: string;
-      included: string[];
+      included: ServiceItem[];
+    };
+    engine: {
+      title: string;
+      intro: string;
+      inputsTitle: string;
+      inputs: string[];
+      coreLabel: string;
+      outputsTitle: string;
+      outputs: string[];
+      capabilities: ServiceItem[];
     };
     scoring: {
       title: string;
@@ -87,6 +116,10 @@ export interface TranslationContent {
       oasis: string[];
       note: string;
     };
+    faq: {
+      title: string;
+      items: ServiceItem[];
+    };
     ctaTitle: string;
     ctaBody: string;
   };
@@ -96,6 +129,11 @@ export interface TranslationContent {
     sectionTitle: string;
     sectionIntro: string;
     items: PillarContent[];
+    flow: {
+      title: string;
+      intro: string;
+      steps: ServiceItem[];
+    };
   };
   adgm: {
     meta: PageMeta;
@@ -166,6 +204,10 @@ export interface TranslationContent {
         sentToLabel: string;
         resetLabel: string;
       };
+    };
+    topics: {
+      title: string;
+      items: ServiceItem[];
     };
   };
   team: {

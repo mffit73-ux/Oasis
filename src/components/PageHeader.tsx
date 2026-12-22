@@ -1,4 +1,5 @@
 import { motion } from 'motion/react';
+import { IMAGES } from '../config/images';
 import { EASE } from '../config/motion';
 import { EditorialImage } from './EditorialImage';
 
@@ -10,12 +11,7 @@ interface PageHeaderProps {
 }
 
 /** Dark banner at the top of every page except the home page. */
-export function PageHeader({
-  kicker,
-  title,
-  intro,
-  image = '/src/assets/images/adgm_sky_tower_architecture_1796890349562.jpg',
-}: PageHeaderProps) {
+export function PageHeader({ kicker, title, intro, image = IMAGES.waterfront }: PageHeaderProps) {
   return (
     <section id="top" className="relative overflow-hidden bg-[#0B0F17] text-[#F7F5F0]">
       <div className="pointer-events-none absolute inset-0" aria-hidden="true">

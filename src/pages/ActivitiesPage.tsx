@@ -2,6 +2,8 @@ import { ContactCta } from '../components/ContactCta';
 import { CorePillarsSection } from '../components/CorePillarsSection';
 import { PageHeader } from '../components/PageHeader';
 import { PageLayout } from '../components/PageLayout';
+import { StepsBand } from '../components/StepsBand';
+import { IMAGES } from '../config/images';
 
 export function ActivitiesPage() {
   return (
@@ -12,9 +14,14 @@ export function ActivitiesPage() {
             kicker={t.pillars.sectionKicker}
             title={t.pillars.sectionTitle}
             intro={t.pillars.sectionIntro}
-            image="/src/assets/images/pillar_treasury_planning_1796890348405.jpg"
+            image={IMAGES.atrium}
           />
           <CorePillarsSection t={t.pillars} />
+          <StepsBand
+            title={t.pillars.flow.title}
+            intro={t.pillars.flow.intro}
+            steps={t.pillars.flow.steps}
+          />
           <ContactCta t={t.cta} lang={lang} />
         </>
       )}
