@@ -1,24 +1,16 @@
 import { Mail } from 'lucide-react';
 import { CORPORATE_EMAIL } from '../config/corporate';
+import { PAGE_PATHS, SitePage, getMenuLinks } from '../config/navigation';
 import { TranslationContent } from '../i18n/translations';
-import { SitePage, TEAM_PAGE_PATH } from './Navbar';
 
 interface FooterProps {
   t: TranslationContent['footer'];
   nav: TranslationContent['nav'];
-  currentPage?: SitePage;
+  currentPage: SitePage;
 }
 
-export function Footer({ t, nav, currentPage = 'home' }: FooterProps) {
-  const homePrefix = currentPage === 'home' ? '' : '/';
-
-  const links = [
-    { href: `${homePrefix}#activities`, label: nav.activities },
-    { href: `${homePrefix}#adgm-presence`, label: nav.adgm },
-    { href: `${homePrefix}#governance`, label: nav.governance },
-    { href: TEAM_PAGE_PATH, label: nav.team },
-    { href: `${homePrefix}#contact`, label: nav.contact },
-  ];
+export function Footer({ t, nav, currentPage }: FooterProps) {
+  const links = getMenuLinks(nav, currentPage);
 
   return (
     <footer className="border-t border-[#0B0F17]/15 bg-[#F7F5F0] text-[#0B0F17]">
@@ -27,7 +19,7 @@ export function Footer({ t, nav, currentPage = 'home' }: FooterProps) {
           {/* Prominent Company Logo & Entity Summary */}
           <div className="lg:col-span-4">
             <a
-              href={currentPage === 'home' ? '#top' : '/'}
+              href={PAGE_PATHS.home}
               aria-label={nav.homeLabel}
               className="inline-block py-1"
             >

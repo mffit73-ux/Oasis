@@ -2,6 +2,7 @@ import { ArrowLeft, ArrowRight, Mail } from 'lucide-react';
 import { motion, useReducedMotion, useScroll, useTransform } from 'motion/react';
 import { useRef } from 'react';
 import { CORPORATE_EMAIL } from '../config/corporate';
+import { PAGE_PATHS } from '../config/navigation';
 import { Language, TranslationContent } from '../i18n/translations';
 import { EditorialImage } from './EditorialImage';
 
@@ -96,7 +97,7 @@ export function HeroSection({ t, lang }: HeroSectionProps) {
             className="mt-9 flex flex-wrap items-center gap-4"
           >
             <a
-              href="#contact"
+              href={PAGE_PATHS.contact}
               className="inline-flex min-h-[48px] shrink-0 items-center justify-center gap-2.5 whitespace-nowrap rounded bg-[#C8A96E] px-6 py-3 text-sm font-semibold text-[#0B0F17] transition-colors duration-150 hover:bg-[#D8BD88] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#C8A96E]"
             >
               <span>{t.primaryCta}</span>
@@ -104,7 +105,7 @@ export function HeroSection({ t, lang }: HeroSectionProps) {
             </a>
 
             <a
-              href="#activities"
+              href={PAGE_PATHS.activities}
               className="inline-flex min-h-[48px] shrink-0 items-center justify-center whitespace-nowrap rounded border border-[#F7F5F0]/30 bg-[#0B0F17]/50 px-6 py-3 text-sm font-medium text-[#F7F5F0] backdrop-blur-xs transition-colors duration-150 hover:border-[#C8A96E] hover:bg-[#0B0F17]/80 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#C8A96E]"
             >
               {t.secondaryCta}

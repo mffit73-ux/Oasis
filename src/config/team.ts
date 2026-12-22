@@ -108,16 +108,6 @@ export const TRACK_RECORD = {
       en: 'Fastest-growing company in Europe by Inc. 5000 Europe: Esketit.',
       ar: 'ثاني أسرع الشركات نمواً في أوروبا وفق تصنيف Inc. 5000 Europe: شركة Esketit.',
     },
-    {
-      value: '$500M',
-      en: 'Raised to support lending operations.',
-      ar: 'تم جمعها لدعم عمليات الإقراض.',
-    },
-    {
-      value: '$200M',
-      en: 'Projected 2025 revenue run rate for all founded businesses.',
-      ar: 'معدل الإيرادات السنوي المتوقع لعام 2025 لجميع الشركات المؤسَّسة.',
-    },
   ] as TrackRecordStat[],
   ventures: [
     'AvaFin',

@@ -34,11 +34,15 @@ export default defineConfig(() => {
       },
     },
     build: {
-      // Two pages: the home page and the Meet the Team page (served at /team/).
+      // One entry per page. Each folder is served at its own address, e.g. /what-we-do/.
       rolldownOptions: {
         input: {
           main: path.resolve(__dirname, 'index.html'),
+          whatWeDo: path.resolve(__dirname, 'what-we-do/index.html'),
+          activities: path.resolve(__dirname, 'activities/index.html'),
+          governance: path.resolve(__dirname, 'governance/index.html'),
           team: path.resolve(__dirname, 'team/index.html'),
+          contact: path.resolve(__dirname, 'contact/index.html'),
         },
       },
     },

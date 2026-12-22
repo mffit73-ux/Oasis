@@ -1,32 +1,20 @@
 import { Menu, X } from 'lucide-react';
 import { AnimatePresence, motion } from 'motion/react';
 import { useState } from 'react';
+import { PAGE_PATHS, SitePage, getMenuLinks } from '../config/navigation';
 import { Language, TranslationContent } from '../i18n/translations';
-
-export type SitePage = 'home' | 'team';
-
-export const TEAM_PAGE_PATH = '/team/';
 
 interface NavbarProps {
   lang: Language;
   onChangeLang: (lang: Language) => void;
   t: TranslationContent['nav'];
-  currentPage?: SitePage;
+  currentPage: SitePage;
 }
 
-export function Navbar({ lang, onChangeLang, t, currentPage = 'home' }: NavbarProps) {
+export function Navbar({ lang, onChangeLang, t, currentPage }: NavbarProps) {
   const [mobileOpen, setMobileOpen] = useState(false);
 
-  // Section links scroll in place on the home page and go back to it from other pages.
-  const homePrefix = currentPage === 'home' ? '' : '/';
-
-  const navLinks = [
-    { href: `${homePrefix}#activities`, label: t.activities, current: false },
-    { href: `${homePrefix}#adgm-presence`, label: t.adgm, current: false },
-    { href: `${homePrefix}#governance`, label: t.governance, current: false },
-    { href: TEAM_PAGE_PATH, label: t.team, current: currentPage === 'team' },
-    { href: `${homePrefix}#contact`, label: t.contact, current: false },
-  ];
+  const navLinks = getMenuLinks(t, currentPage);
 
   const handleNavClick = () => {
     setMobileOpen(false);
@@ -37,7 +25,7 @@ export function Navbar({ lang, onChangeLang, t, currentPage = 'home' }: NavbarPr
       <div className="mx-auto flex h-[150px] max-w-7xl items-center justify-between gap-4 px-4 sm:px-6 lg:gap-8 lg:px-8">
         {/* Zone 1: Prominent Company Logo */}
         <a
-          href={currentPage === 'home' ? '#top' : '/'}
+          href={PAGE_PATHS.home}
           aria-label={t.homeLabel}
           className="flex shrink-0 items-center py-1.5 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#C8A96E]"
         >
@@ -99,7 +87,7 @@ export function Navbar({ lang, onChangeLang, t, currentPage = 'home' }: NavbarPr
           </div>
 
           <a
-            href={`${homePrefix}#contact`}
+            href={PAGE_PATHS.contact}
             className="inline-flex min-h-[42px] shrink-0 items-center justify-center whitespace-nowrap rounded border border-[#0B0F17] bg-[#0B0F17] px-5 py-2 text-xs font-semibold tracking-wide text-[#F7F5F0] transition-colors duration-150 hover:border-[#C8A96E] hover:bg-[#161D2B] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#C8A96E]"
           >
             {t.cta}
@@ -209,7 +197,7 @@ export function Navbar({ lang, onChangeLang, t, currentPage = 'home' }: NavbarPr
               </div>
 
               <a
-                href={`${homePrefix}#contact`}
+                href={PAGE_PATHS.contact}
                 onClick={handleNavClick}
                 className="flex min-h-[44px] w-full items-center justify-center rounded bg-[#0B0F17] px-4 py-2.5 text-sm font-semibold text-[#F7F5F0] transition-colors hover:bg-[#161D2B]"
               >

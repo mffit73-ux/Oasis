@@ -2,7 +2,6 @@ import { motion } from 'motion/react';
 import { useState } from 'react';
 import { CORPORATE_EMAIL } from '../config/corporate';
 import { TranslationContent } from '../i18n/translations';
-import { EditorialImage } from './EditorialImage';
 
 interface AdgmPresenceSectionProps {
   t: TranslationContent['adgm'];
@@ -12,32 +11,9 @@ export function AdgmPresenceSection({ t }: AdgmPresenceSectionProps) {
   const [selectedDiscipline, setSelectedDiscipline] = useState<string>(t.disciplines[0].id);
 
   return (
-    <section
-      id="adgm-presence"
-      className="relative bg-[#0B0F17] text-[#F7F5F0]"
-    >
-      {/* Full-Bleed Architectural Al Reem Island / ADGM Showcase */}
-      <div className="relative h-[340px] w-full overflow-hidden sm:h-[420px] lg:h-[480px]">
-        <EditorialImage
-          src="/src/assets/images/adgm_sky_tower_architecture_1796890349562.jpg"
-          alt={t.imageAlt}
-          fallbackTitle={t.imageCaption}
-          className="h-full w-full object-cover object-center"
-        />
-        <div
-          aria-hidden="true"
-          className="absolute inset-0 bg-gradient-to-t from-[#0B0F17] via-[#0B0F17]/45 to-[#0B0F17]/30"
-        />
-
-        <div className="absolute inset-x-0 bottom-0 mx-auto max-w-7xl px-4 pb-8 sm:px-6 lg:px-8">
-          <p className="font-editorial text-sm italic text-[#C8A96E] sm:text-base">
-            {t.imageCaption}
-          </p>
-        </div>
-      </div>
-
+    <section className="relative border-t border-[#F7F5F0]/10 bg-[#0B0F17] text-[#F7F5F0]">
       {/* Institutional Profile & Operating Principles */}
-      <div className="mx-auto max-w-7xl px-4 pb-20 pt-10 sm:px-6 sm:pb-28 sm:pt-14 lg:px-8">
+      <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-24 lg:px-8">
         <div className="grid gap-12 lg:grid-cols-12 lg:gap-14">
           {/* Left Column: ADGM Institutional Profile */}
           <motion.div
@@ -47,21 +23,11 @@ export function AdgmPresenceSection({ t }: AdgmPresenceSectionProps) {
             transition={{ duration: 0.45, ease: [0.16, 1, 0.3, 1] }}
             className="lg:col-span-5"
           >
-            <p className="text-xs font-semibold tracking-wider text-[#C8A96E] sm:text-sm">
-              {t.sectionKicker}
-            </p>
-            <h2 className="font-editorial text-balance-heading mt-3 text-3xl font-semibold tracking-tight text-[#F7F5F0] sm:text-4xl lg:text-[2.75rem]">
-              {t.sectionTitle}
-            </h2>
-            <p className="mt-4 text-sm leading-relaxed text-[#F7F5F0]/75 sm:text-base">
-              {t.sectionIntro}
-            </p>
-
             {/* Registered Entity Specification List */}
-            <div className="mt-8 rounded border border-[#F7F5F0]/15 bg-[#101622] p-6">
-              <h3 className="border-b border-[#F7F5F0]/12 pb-3 text-sm font-semibold tracking-wide text-[#C8A96E]">
+            <div className="rounded border border-[#F7F5F0]/15 bg-[#101622] p-6">
+              <h2 className="border-b border-[#F7F5F0]/12 pb-3 text-sm font-semibold tracking-wide text-[#C8A96E]">
                 {t.entityCardTitle}
-              </h3>
+              </h2>
 
               <dl className="divide-y divide-[#F7F5F0]/10">
                 {t.entityRows.map((row) => {
@@ -90,16 +56,15 @@ export function AdgmPresenceSection({ t }: AdgmPresenceSectionProps) {
 
           {/* Right Column: Institutional Operating Principles */}
           <motion.div
-            id="governance"
             initial={{ opacity: 0, y: 14 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 'some' }}
             transition={{ duration: 0.5, delay: 0.08, ease: [0.16, 1, 0.3, 1] }}
-            className="flex flex-col justify-center lg:col-span-7"
+            className="lg:col-span-7"
           >
-            <h3 className="text-xs font-semibold tracking-wider text-[#C8A96E] sm:text-sm">
+            <h2 className="text-xs font-semibold tracking-wider text-[#C8A96E] sm:text-sm">
               {t.disciplinesTitle}
-            </h3>
+            </h2>
 
             <div className="mt-5 space-y-4">
               {t.disciplines.map((item) => {
@@ -127,9 +92,9 @@ export function AdgmPresenceSection({ t }: AdgmPresenceSectionProps) {
                       <span className="font-editorial text-2xl font-semibold text-[#C8A96E]">
                         {item.index}
                       </span>
-                      <h4 className="font-editorial text-xl font-semibold text-[#F7F5F0] sm:text-2xl">
+                      <h3 className="font-editorial text-xl font-semibold text-[#F7F5F0] sm:text-2xl">
                         {item.title}
-                      </h4>
+                      </h3>
                     </div>
 
                     <p className="mt-2.5 text-sm leading-relaxed text-[#F7F5F0]/80">

@@ -15,29 +15,8 @@ const PILLAR_IMAGES: Record<'planning' | 'liquidity' | 'holding', string> = {
 
 export function CorePillarsSection({ t }: CorePillarsSectionProps) {
   return (
-    <section id="activities" className="bg-[#F7F5F0] py-20 text-[#0B0F17] sm:py-28">
+    <section className="bg-[#F7F5F0] py-6 text-[#0B0F17] sm:py-10">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        {/* Editorial Section Header */}
-        <motion.div
-          initial={{ opacity: 0, y: 14 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, amount: 'some' }}
-          transition={{ duration: 0.45, ease: [0.16, 1, 0.3, 1] }}
-          className="border-b border-[#0B0F17]/15 pb-10"
-        >
-          <p className="text-xs font-semibold tracking-wider text-[#8C6D32] sm:text-sm">
-            {t.sectionKicker}
-          </p>
-          <div className="mt-3 grid gap-6 lg:grid-cols-12 lg:items-end">
-            <h2 className="font-editorial text-balance-heading text-3xl font-semibold tracking-tight text-[#0B0F17] sm:text-4xl lg:col-span-7 lg:text-5xl">
-              {t.sectionTitle}
-            </h2>
-            <p className="text-sm leading-relaxed text-[#0B0F17]/75 sm:text-base lg:col-span-5">
-              {t.sectionIntro}
-            </p>
-          </div>
-        </motion.div>
-
         {/* Alternating Asymmetric Architectural Editorial Rows */}
         <div className="divide-y divide-[#0B0F17]/12">
           {t.items.map((pillar, index) => {
@@ -89,9 +68,9 @@ export function CorePillarsSection({ t }: CorePillarsSectionProps) {
                     </span>
                   </div>
 
-                  <h3 className="font-editorial text-balance-heading mt-4 text-2xl font-semibold tracking-tight text-[#0B0F17] sm:text-3xl lg:text-4xl">
+                  <h2 className="font-editorial text-balance-heading mt-4 text-2xl font-semibold tracking-tight text-[#0B0F17] sm:text-3xl lg:text-4xl">
                     {pillar.title}
-                  </h3>
+                  </h2>
 
                   <p className="mt-4 text-base font-medium leading-relaxed text-[#0B0F17]/90">
                     {pillar.summary}

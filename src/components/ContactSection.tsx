@@ -160,7 +160,7 @@ export function ContactSection({ t, lang }: ContactSectionProps) {
   };
 
   return (
-    <section id="contact" className="relative bg-[#F7F5F0] py-20 text-[#0B0F17] sm:py-28">
+    <section className="relative bg-[#F7F5F0] py-16 text-[#0B0F17] sm:py-24">
       {/* Accessible Toast Notification */}
       <AnimatePresence>
         {toastMessage && (
@@ -180,26 +180,7 @@ export function ContactSection({ t, lang }: ContactSectionProps) {
       </AnimatePresence>
 
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        {/* Section Heading */}
-        <motion.div
-          initial={{ opacity: 0, y: 14 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, amount: 'some' }}
-          transition={{ duration: 0.45, ease: [0.16, 1, 0.3, 1] }}
-          className="max-w-3xl"
-        >
-          <p className="text-xs font-semibold tracking-wider text-[#8C6D32] sm:text-sm">
-            {t.sectionKicker}
-          </p>
-          <h2 className="font-editorial text-balance-heading mt-3 text-3xl font-semibold tracking-tight text-[#0B0F17] sm:text-4xl lg:text-5xl">
-            {t.sectionTitle}
-          </h2>
-          <p className="mt-4 text-sm leading-relaxed text-[#0B0F17]/75 sm:text-base">
-            {t.sectionIntro}
-          </p>
-        </motion.div>
-
-        <div className="mt-12 grid gap-8 lg:grid-cols-12 lg:gap-12">
+        <div className="grid gap-8 lg:grid-cols-12 lg:gap-12">
           {/* Left Column: Obsidian ADGM Registered Office & Direct Email Panel */}
           <motion.div
             initial={{ opacity: 0, y: 14 }}
@@ -211,7 +192,7 @@ export function ContactSection({ t, lang }: ContactSectionProps) {
             <div>
               <div className="flex items-center gap-2.5 text-sm font-semibold text-[#C8A96E]">
                 <Building2 className="h-4 w-4" aria-hidden="true" />
-                <h3>{t.officeHeading}</h3>
+                <h2>{t.officeHeading}</h2>
               </div>
 
               <div className="mt-6 space-y-6 border-t border-[#F7F5F0]/12 pt-6">
@@ -294,9 +275,9 @@ export function ContactSection({ t, lang }: ContactSectionProps) {
                 <div className="flex h-12 w-12 items-center justify-center rounded border border-[#C8A96E]/40 bg-[#F7F5F0] text-[#8C6D32]">
                   <CheckCircle2 className="h-6 w-6" aria-hidden="true" />
                 </div>
-                <h3 className="font-editorial mt-5 text-2xl font-semibold text-[#0B0F17] sm:text-3xl">
+                <h2 className="font-editorial mt-5 text-2xl font-semibold text-[#0B0F17] sm:text-3xl">
                   {t.form.confirmation.title}
-                </h3>
+                </h2>
                 <p className="mt-2 max-w-lg text-sm leading-relaxed text-[#0B0F17]/75">
                   {t.form.confirmation.body}
                 </p>
@@ -318,9 +299,9 @@ export function ContactSection({ t, lang }: ContactSectionProps) {
             ) : (
               <form onSubmit={handleSubmit} noValidate className="space-y-5">
                 <div className="border-b border-[#0B0F17]/10 pb-4">
-                  <h3 className="font-editorial text-xl font-semibold text-[#0B0F17] sm:text-2xl">
+                  <h2 className="font-editorial text-xl font-semibold text-[#0B0F17] sm:text-2xl">
                     {t.form.heading}
-                  </h3>
+                  </h2>
                 </div>
 
                 <div className="grid gap-5 sm:grid-cols-2">
