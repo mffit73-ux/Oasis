@@ -39,7 +39,7 @@ export function Navbar({ lang, onChangeLang, t, currentPage }: NavbarProps) {
         {/* Zone 2: Concise Single-Line Navigation Links */}
         <nav
           aria-label="Primary"
-          className="hidden items-center gap-8 font-[Georgia] text-[17px] font-medium text-[#0B0F17]/75 xl:flex"
+          className="hidden items-center gap-6 font-[Georgia] 2xl:gap-8 text-[17px] font-medium text-[#0B0F17]/75 xl:flex"
         >
           {navLinks.map((link) => (
             <a
