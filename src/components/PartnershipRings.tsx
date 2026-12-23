@@ -58,9 +58,13 @@ export function PartnershipRings({ t }: { t: TranslationContent['whatWeDo']['rol
       <RoleList
         title={t.partnerTitle}
         items={t.partner}
-        className="border-[#0B0F17]/60 lg:order-1"
+        className="border-[#0B0F17]/60 lg:order-1 lg:self-start"
       />
-      <RoleList title={t.oasisTitle} items={t.oasis} className="border-[#C8A96E] lg:order-3" />
+      <RoleList
+        title={t.oasisTitle}
+        items={t.oasis}
+        className="border-[#C8A96E] lg:order-3 lg:self-start"
+      />
     </div>
   );
 }
