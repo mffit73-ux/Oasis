@@ -404,7 +404,262 @@ html[dir='rtl'] .included-tile::before {
   }
 }
 
+/* Credit scoring: the dial and the four small pictures */
+.dial-arc {
+  stroke-dasharray: 100;
+  stroke-dashoffset: 34;
+  animation: dial-arc 16s ease-in-out infinite;
+}
+
+.dial-needle {
+  transform: rotate(28.8deg);
+  transform-origin: 160px 168px;
+  animation: dial-needle 16s ease-in-out infinite;
+}
+
+@keyframes dial-arc {
+  0%,
+  10%,
+  100% {
+    stroke-dashoffset: 34;
+  }
+  25%,
+  35% {
+    stroke-dashoffset: 62;
+  }
+  50%,
+  60% {
+    stroke-dashoffset: 18;
+  }
+  75%,
+  85% {
+    stroke-dashoffset: 48;
+  }
+}
+
+@keyframes dial-needle {
+  0%,
+  10%,
+  100% {
+    transform: rotate(28.8deg);
+  }
+  25%,
+  35% {
+    transform: rotate(-21.6deg);
+  }
+  50%,
+  60% {
+    transform: rotate(57.6deg);
+  }
+  75%,
+  85% {
+    transform: rotate(3.6deg);
+  }
+}
+
+.score-knob {
+  transform: translateX(var(--c));
+  animation: score-knob 11s ease-in-out infinite;
+}
+
+@keyframes score-knob {
+  0%,
+  15%,
+  100% {
+    transform: translateX(var(--c));
+  }
+  35%,
+  50% {
+    transform: translateX(var(--a));
+  }
+  70%,
+  85% {
+    transform: translateX(var(--b));
+  }
+}
+
+.score-gather {
+  animation: score-gather 7s ease-in-out infinite both;
+}
+
+@keyframes score-gather {
+  0% {
+    transform: translate(0, 0);
+    opacity: 0;
+  }
+  15%,
+  30% {
+    transform: translate(0, 0);
+    opacity: 1;
+  }
+  65% {
+    transform: translate(var(--dx), var(--dy));
+    opacity: 1;
+  }
+  70%,
+  100% {
+    transform: translate(var(--dx), var(--dy));
+    opacity: 0;
+  }
+}
+
+.score-halo {
+  opacity: 0.3;
+  transform-origin: 120px 55px;
+  animation: score-halo 7s ease-in-out infinite;
+}
+
+@keyframes score-halo {
+  0%,
+  45%,
+  100% {
+    transform: scale(0.75);
+    opacity: 0.2;
+  }
+  75% {
+    transform: scale(1.15);
+    opacity: 0.45;
+  }
+}
+
+.score-send {
+  animation: score-send 6s ease-in-out infinite both;
+}
+
+.score-return {
+  animation: score-return 6s ease-in-out infinite both;
+}
+
+.score-answer {
+  animation: score-answer 6s ease-in-out infinite;
+}
+
+@keyframes score-send {
+  0% {
+    transform: translateX(0);
+    opacity: 0;
+  }
+  8%,
+  30% {
+    opacity: 1;
+  }
+  38%,
+  100% {
+    transform: translateX(76px);
+    opacity: 0;
+  }
+}
+
+@keyframes score-answer {
+  0%,
+  36%,
+  100% {
+    opacity: 0.35;
+  }
+  48%,
+  80% {
+    opacity: 1;
+  }
+}
+
+@keyframes score-return {
+  0%,
+  52% {
+    transform: translateX(0);
+    opacity: 0;
+  }
+  60%,
+  82% {
+    opacity: 1;
+  }
+  90%,
+  100% {
+    transform: translateX(-76px);
+    opacity: 0;
+  }
+}
+
+.score-draw {
+  stroke-dasharray: 100;
+  animation: score-draw 8s ease-in-out infinite;
+}
+
+@keyframes score-draw {
+  0% {
+    stroke-dashoffset: 100;
+    opacity: 1;
+  }
+  55%,
+  85% {
+    stroke-dashoffset: 0;
+    opacity: 1;
+  }
+  97%,
+  100% {
+    stroke-dashoffset: 0;
+    opacity: 0;
+  }
+}
+
+/* Who does what: two rings drift together, and the shared centre warms as they meet */
+:root {
+  --toward-end: 1;
+}
+
+html[dir='rtl'] {
+  --toward-end: -1;
+}
+
+.rings-partner {
+  --shift: calc(var(--toward-end) * 12px);
+}
+
+.rings-oasis {
+  --shift: calc(var(--toward-end) * -12px);
+}
+
+.rings-partner,
+.rings-oasis {
+  animation: rings-meet 9s ease-in-out infinite alternate;
+}
+
+.rings-shared {
+  animation: rings-shared 9s ease-in-out infinite alternate;
+}
+
+@keyframes rings-meet {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(var(--shift));
+  }
+}
+
+@keyframes rings-shared {
+  from {
+    transform: scale(0.9);
+    box-shadow: 0 0 0 0 rgb(200 169 110 / 0);
+  }
+  to {
+    transform: scale(1.08);
+    box-shadow: 0 0 28px 8px rgb(200 169 110 / 0.5);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
+  .dial-arc,
+  .dial-needle,
+  .score-knob,
+  .score-gather,
+  .score-halo,
+  .score-send,
+  .score-return,
+  .score-answer,
+  .score-draw,
+  .rings-partner,
+  .rings-oasis,
+  .rings-shared,
   .journey-line::before,
   .journey-line::after,
   .journey-node,

@@ -107,6 +107,7 @@ export interface TranslationContent {
     scoring: {
       title: string;
       intro: string;
+      dialCaption: string;
       items: ServiceItem[];
     };
     roles: {

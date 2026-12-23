@@ -206,6 +206,7 @@ export const en: TranslationContent = {
       title: 'Credit Scoring Services',
       intro:
         'Already lending? You can use our scoring and decision engine with your own process, without handing over the rest.',
+      dialCaption: 'One reliable view of every customer',
       items: [
         {
           title: 'Scorecard design',

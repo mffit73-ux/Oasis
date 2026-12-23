@@ -1,7 +1,6 @@
 import {
   CalendarClock,
   ChartColumn,
-  Check,
   Cpu,
   FileText,
   Gauge,
@@ -18,10 +17,11 @@ import { motion } from 'motion/react';
 import { CSSProperties } from 'react';
 import { ContactCta } from '../components/ContactCta';
 import { DecisionEngineDiagram } from '../components/DecisionEngineDiagram';
-import { EditorialImage } from '../components/EditorialImage';
 import { LendingJourney } from '../components/LendingJourney';
 import { PageHeader } from '../components/PageHeader';
 import { PageLayout } from '../components/PageLayout';
+import { PartnershipRings } from '../components/PartnershipRings';
+import { ScoringShowcase } from '../components/ScoringShowcase';
 import { SectionHeader } from '../components/SectionHeader';
 import { IMAGES } from '../config/images';
 import { EASE, fadeUp } from '../config/motion';
@@ -140,28 +140,7 @@ function ScoringSection({ t }: { t: WhatWeDoText['scoring'] }) {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeader index="03" title={t.title} intro={t.intro} tone="light" />
 
-        <div className="mt-12 grid gap-10 lg:grid-cols-12 lg:gap-14">
-          <div className="grid gap-x-10 gap-y-9 sm:grid-cols-2 lg:col-span-7">
-            {t.items.map((item, index) => (
-              <motion.article
-                key={item.title}
-                {...fadeUp}
-                transition={{ duration: 0.5, delay: index * 0.05, ease: EASE }}
-                className="border-t-2 border-[#C8A96E] pt-5"
-              >
-                <h3 className="font-editorial text-2xl font-semibold tracking-tight">
-                  {item.title}
-                </h3>
-                <p className="mt-2.5 text-sm leading-relaxed text-[#0B0F17]/75 sm:text-base">
-                  {item.body}
-                </p>
-              </motion.article>
-            ))}
-          </div>
-          <div className="min-h-[280px] overflow-hidden rounded-sm bg-[#0B0F17] lg:col-span-5">
-            <EditorialImage src={IMAGES.tower} alt="" className="h-full w-full object-cover" />
-          </div>
-        </div>
+        <ScoringShowcase t={t} />
       </div>
     </section>
   );
@@ -199,11 +178,6 @@ function FaqSection({ t }: { t: WhatWeDoText['faq'] }) {
 }
 
 function RolesSection({ t }: { t: WhatWeDoText['roles'] }) {
-  const columns = [
-    { title: t.partnerTitle, items: t.partner },
-    { title: t.oasisTitle, items: t.oasis },
-  ];
-
   return (
     <section
       id="who-does-what"
@@ -212,30 +186,9 @@ function RolesSection({ t }: { t: WhatWeDoText['roles'] }) {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeader index="04" title={t.title} intro={t.intro} tone="light" />
 
-        <div className="mt-12 grid gap-6 lg:grid-cols-2">
-          {columns.map((column, index) => (
-            <motion.div
-              key={column.title}
-              {...fadeUp}
-              transition={{ duration: 0.5, delay: index * 0.05, ease: EASE }}
-              className="rounded border border-[#0B0F17]/12 bg-white p-7 sm:p-8"
-            >
-              <h3 className="font-editorial text-2xl font-semibold tracking-tight">
-                {column.title}
-              </h3>
-              <ul className="mt-5 space-y-3 border-t border-[#0B0F17]/12 pt-5">
-                {column.items.map((item) => (
-                  <li key={item} className="flex items-start gap-3 text-sm text-[#0B0F17]/85">
-                    <Check className="mt-0.5 h-4 w-4 shrink-0 text-[#8C6D32]" aria-hidden="true" />
-                    <span>{item}</span>
-                  </li>
-                ))}
-              </ul>
-            </motion.div>
-          ))}
-        </div>
+        <PartnershipRings t={t} />
 
-        <p className="mt-8 max-w-3xl text-sm leading-relaxed text-[#0B0F17]/70">{t.note}</p>
+        <p className="mt-12 max-w-3xl text-sm leading-relaxed text-[#0B0F17]/70">{t.note}</p>
       </div>
     </section>
   );
