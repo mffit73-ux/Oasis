@@ -1,6 +1,12 @@
 import {
+  CalendarClock,
+  ChartColumn,
   Check,
+  Cpu,
+  FileText,
   Gauge,
+  Handshake,
+  Layers,
   Plus,
   RefreshCw,
   Scale,
@@ -9,9 +15,11 @@ import {
   Users,
 } from 'lucide-react';
 import { motion } from 'motion/react';
+import { CSSProperties } from 'react';
 import { ContactCta } from '../components/ContactCta';
 import { DecisionEngineDiagram } from '../components/DecisionEngineDiagram';
 import { EditorialImage } from '../components/EditorialImage';
+import { LendingJourney } from '../components/LendingJourney';
 import { PageHeader } from '../components/PageHeader';
 import { PageLayout } from '../components/PageLayout';
 import { SectionHeader } from '../components/SectionHeader';
@@ -22,6 +30,7 @@ import { TranslationContent } from '../i18n/translations';
 type WhatWeDoText = TranslationContent['whatWeDo'];
 
 const STAGE_ICONS = [ShieldCheck, Gauge, Scale, Users, SlidersHorizontal, RefreshCw];
+const INCLUDED_ICONS = [FileText, Layers, Cpu, CalendarClock, Handshake, ChartColumn];
 
 function LendingSection({ t }: { t: WhatWeDoText['lending'] }) {
   return (
@@ -32,61 +41,35 @@ function LendingSection({ t }: { t: WhatWeDoText['lending'] }) {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeader index="01" title={t.title} intro={t.intro} tone="light" />
 
-        <div className="mt-12 grid gap-12 lg:grid-cols-12 lg:gap-14">
-          <div className="hidden lg:col-span-5 lg:block">
-            <div className="sticky top-[182px] h-[560px] overflow-hidden rounded-sm bg-[#0B0F17]">
-              <EditorialImage src={IMAGES.skyline} alt="" className="h-full w-full object-cover" />
-            </div>
-          </div>
-
-          <div className="lg:col-span-7">
-            <h3 className="text-xs font-semibold tracking-wider text-[#8C6D32] sm:text-sm">
-              {t.stepsTitle}
-            </h3>
-            <ol className="mt-6">
-              {t.steps.map((step, index) => (
-                <motion.li
-                  key={step.title}
-                  {...fadeUp}
-                  transition={{ duration: 0.45, ease: EASE }}
-                  className="relative flex gap-6 pb-9 last:pb-0"
-                >
-                  {index < t.steps.length - 1 && (
-                    <span
-                      aria-hidden="true"
-                      className="absolute bottom-0 start-6 top-12 w-px bg-[#C8A96E]/60"
-                    />
-                  )}
-                  <span
-                    aria-hidden="true"
-                    className="font-editorial flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-[#0B0F17] text-xl font-semibold text-[#C8A96E]"
-                  >
-                    {index + 1}
-                  </span>
-                  <div className="pt-1.5">
-                    <h4 className="font-editorial text-2xl font-semibold tracking-tight">
-                      {step.title}
-                    </h4>
-                    <p className="mt-2 text-sm leading-relaxed text-[#0B0F17]/75 sm:text-base">
-                      {step.body}
-                    </p>
-                  </div>
-                </motion.li>
-              ))}
-            </ol>
-          </div>
-        </div>
+        <motion.div {...fadeUp} transition={{ duration: 0.5, ease: EASE }} className="mt-12">
+          <LendingJourney t={t} />
+        </motion.div>
 
         <h3 className="mt-16 text-xs font-semibold tracking-wider text-[#8C6D32] sm:text-sm">
           {t.includedTitle}
         </h3>
         <ul className="mt-5 grid gap-px overflow-hidden rounded border border-[#0B0F17]/12 bg-[#0B0F17]/12 sm:grid-cols-2 lg:grid-cols-3">
-          {t.included.map((item) => (
-            <li key={item.title} className="bg-white p-6 sm:p-7">
-              <h4 className="font-editorial text-xl font-semibold sm:text-2xl">{item.title}</h4>
-              <p className="mt-2 text-sm leading-relaxed text-[#0B0F17]/75">{item.body}</p>
-            </li>
-          ))}
+          {t.included.map((item, index) => {
+            const Icon = INCLUDED_ICONS[index % INCLUDED_ICONS.length];
+            return (
+              <motion.li
+                key={item.title}
+                {...fadeUp}
+                transition={{ duration: 0.45, delay: index * 0.07, ease: EASE }}
+                style={{ '--i': index } as CSSProperties}
+                className="included-tile group relative bg-white p-6 sm:p-7"
+              >
+                <Icon
+                  className="h-7 w-7 text-[#8C6D32] transition-transform duration-300 group-hover:-translate-y-1"
+                  aria-hidden="true"
+                />
+                <h4 className="font-editorial mt-4 text-xl font-semibold sm:text-2xl">
+                  {item.title}
+                </h4>
+                <p className="mt-2 text-sm leading-relaxed text-[#0B0F17]/75">{item.body}</p>
+              </motion.li>
+            );
+          })}
         </ul>
       </div>
     </section>

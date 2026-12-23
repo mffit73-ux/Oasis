@@ -12,7 +12,12 @@ export function HomePage() {
       {(t, lang) => (
         <>
           <HeroSection t={t.hero} lang={lang} />
-          <HomeServices t={t.home.services} engine={t.whatWeDo.engine} lang={lang} />
+          <HomeServices
+            t={t.home.services}
+            lending={t.whatWeDo.lending}
+            engine={t.whatWeDo.engine}
+            lang={lang}
+          />
           <HomeActivities t={t.home.activities} pillars={t.pillars.items} lang={lang} />
           <LeadershipStrip t={t.leadership} portraitAlt={t.team.portraitAlt} lang={lang} />
           <LocationBand t={t.location} address={t.footer.addressShort} />

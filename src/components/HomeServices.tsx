@@ -6,15 +6,17 @@ import { PAGE_PATHS } from '../config/navigation';
 import { Language, TranslationContent } from '../i18n/translations';
 import { DecisionEngineDiagram } from './DecisionEngineDiagram';
 import { EditorialImage } from './EditorialImage';
+import { LendingJourney } from './LendingJourney';
 
 interface HomeServicesProps {
   t: TranslationContent['home']['services'];
+  lending: TranslationContent['whatWeDo']['lending'];
   engine: TranslationContent['whatWeDo']['engine'];
   lang: Language;
 }
 
 /** Home page introduction to lending as a service and credit scoring. */
-export function HomeServices({ t, engine, lang }: HomeServicesProps) {
+export function HomeServices({ t, lending, engine, lang }: HomeServicesProps) {
   const DirectionalArrow = lang === 'ar' ? ArrowLeft : ArrowRight;
   const services = [
     {
@@ -84,6 +86,10 @@ export function HomeServices({ t, engine, lang }: HomeServicesProps) {
             </motion.a>
           ))}
         </div>
+
+        <motion.div {...fadeUp} transition={{ duration: 0.5, ease: EASE }} className="mt-6">
+          <LendingJourney t={lending} compact />
+        </motion.div>
 
         <motion.div {...fadeUp} transition={{ duration: 0.5, ease: EASE }} className="mt-6">
           <DecisionEngineDiagram t={engine} />

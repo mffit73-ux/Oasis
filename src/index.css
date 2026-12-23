@@ -177,7 +177,241 @@
   }
 }
 
+/* Lending journey: a light travels from step to step, and each step lights up as it arrives */
+.journey-line,
+.journey-node,
+.journey-ring,
+.journey-title,
+.included-tile {
+  --step: 2.2s;
+  --cycle: calc(var(--step) * 6);
+  --wait: calc(var(--i, 0) * var(--step));
+}
+
+.journey-line {
+  background-color: rgb(200 169 110 / 0.28);
+}
+
+.journey-line::before,
+.journey-line::after {
+  content: '';
+  position: absolute;
+  inset-inline-start: 0;
+  top: 0;
+  opacity: 0;
+}
+
+.journey-line::before {
+  width: 100%;
+  height: 100%;
+  background-color: #c8a96e;
+  transform-origin: top;
+  animation: journey-trail-down var(--cycle) ease-in-out var(--wait) infinite;
+}
+
+.journey-line::after {
+  width: 8px;
+  height: 8px;
+  margin-inline-start: -3.5px;
+  border-radius: 999px;
+  background-color: #dfc592;
+  box-shadow: 0 0 14px 4px rgb(200 169 110 / 0.6);
+  animation: journey-light-down var(--cycle) ease-in-out var(--wait) infinite;
+}
+
+@keyframes journey-trail-down {
+  0%,
+  6% {
+    transform: scaleY(0);
+    opacity: 1;
+  }
+  16.6% {
+    transform: scaleY(1);
+    opacity: 1;
+  }
+  45%,
+  100% {
+    transform: scaleY(1);
+    opacity: 0;
+  }
+}
+
+@keyframes journey-light-down {
+  0%,
+  6% {
+    top: -4px;
+    opacity: 0;
+  }
+  8%,
+  15% {
+    opacity: 1;
+  }
+  16.6%,
+  100% {
+    top: calc(100% - 4px);
+    opacity: 0;
+  }
+}
+
+@keyframes journey-trail-across {
+  0%,
+  6% {
+    transform: scaleX(0);
+    opacity: 1;
+  }
+  16.6% {
+    transform: scaleX(1);
+    opacity: 1;
+  }
+  45%,
+  100% {
+    transform: scaleX(1);
+    opacity: 0;
+  }
+}
+
+@keyframes journey-light-across {
+  0%,
+  6% {
+    inset-inline-start: -4px;
+    opacity: 0;
+  }
+  8%,
+  15% {
+    opacity: 1;
+  }
+  16.6%,
+  100% {
+    inset-inline-start: calc(100% - 4px);
+    opacity: 0;
+  }
+}
+
+@media (min-width: 80rem) {
+  .journey-line::before {
+    transform-origin: left;
+    animation-name: journey-trail-across;
+  }
+
+  html[dir='rtl'] .journey-line::before {
+    transform-origin: right;
+  }
+
+  .journey-line::after {
+    top: -3.5px;
+    margin-inline-start: 0;
+    animation-name: journey-light-across;
+  }
+}
+
+.journey-node {
+  border-color: rgb(200 169 110 / 0.45);
+  background-color: #131b2a;
+  color: #c8a96e;
+  animation: journey-node var(--cycle) ease-out var(--wait) infinite;
+}
+
+.journey-ring {
+  border: 1px solid rgb(200 169 110 / 0.7);
+  opacity: 0;
+  animation: journey-ring var(--cycle) ease-out var(--wait) infinite;
+}
+
+.journey-title {
+  animation: journey-title var(--cycle) ease-out var(--wait) infinite;
+}
+
+@keyframes journey-node {
+  2%,
+  11% {
+    border-color: #c8a96e;
+    background-color: #c8a96e;
+    color: #0b0f17;
+    box-shadow: 0 0 30px 6px rgb(200 169 110 / 0.4);
+  }
+  24% {
+    border-color: rgb(200 169 110 / 0.45);
+    background-color: #131b2a;
+    color: #c8a96e;
+    box-shadow: 0 0 0 0 rgb(200 169 110 / 0);
+  }
+}
+
+@keyframes journey-ring {
+  0%,
+  1% {
+    transform: scale(1);
+    opacity: 0.8;
+  }
+  15%,
+  100% {
+    transform: scale(1.8);
+    opacity: 0;
+  }
+}
+
+@keyframes journey-title {
+  2%,
+  11% {
+    color: #dfc592;
+  }
+  24% {
+    color: #f7f5f0;
+  }
+}
+
+/* What is included: a gold line draws across the top of each tile in turn */
+.included-tile::before {
+  content: '';
+  position: absolute;
+  inset-inline: 0;
+  top: 0;
+  height: 2px;
+  background-color: #c8a96e;
+  transform: scaleX(0);
+  transform-origin: left;
+  animation: included-line var(--cycle) ease-in-out var(--wait) infinite;
+}
+
+html[dir='rtl'] .included-tile::before {
+  transform-origin: right;
+}
+
+@keyframes included-line {
+  0% {
+    transform: scaleX(0);
+    opacity: 1;
+  }
+  12%,
+  18% {
+    transform: scaleX(1);
+    opacity: 1;
+  }
+  30%,
+  100% {
+    transform: scaleX(1);
+    opacity: 0;
+  }
+}
+
+.slow-drift {
+  animation: slow-drift 24s ease-in-out infinite alternate;
+}
+
+@keyframes slow-drift {
+  to {
+    transform: scale(1.1);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
+  .journey-line::before,
+  .journey-line::after,
+  .journey-node,
+  .journey-ring,
+  .journey-title,
+  .included-tile::before,
+  .slow-drift,
   .engine-flow::after,
   .engine-ring,
   .engine-core,
