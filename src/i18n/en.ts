@@ -149,45 +149,61 @@ export const en: TranslationContent = {
       ],
     },
     engine: {
-      title: 'Our Decision Engine',
+      title: 'The Oasis Decision Engine',
       intro:
-        'State-of-the-art technology at the centre of everything we do. It turns what we know about an applicant into a fair, consistent decision.',
-      inputsTitle: 'What it looks at',
-      inputs: [
-        'Credit bureau report',
-        'Income and employment',
-        'Application details',
-        'Repayment history',
-      ],
+        'Our proprietary, state-of-the-art engine brings risk assessment, affordability, segmentation, pricing and limits together in one automated process. Every application is held to the same standard, and every outcome can be explained.',
+      inputsTitle: 'Information in',
+      inputs: ['Customer data', 'Financial data', 'Credit data', 'Behavioural data'],
       coreLabel: 'Decision engine',
-      outputsTitle: 'What it returns',
-      outputs: ['Risk grade', 'Customer segment', 'Price', 'Credit limit', 'Decision'],
-      capabilities: [
+      outputsTitle: 'Decision out',
+      outputs: ['Decision', 'Risk grade', 'Customer segment', 'Price', 'Credit limit'],
+      stagesTitle: 'Inside the engine',
+      stages: [
         {
-          title: 'Assesses',
-          body: 'Checks eligibility and affordability, and scores the risk of every application.',
+          title: 'Screening',
+          body: 'Confirms identity and eligibility, and checks for signs of fraud, before any credit assessment begins.',
         },
         {
-          title: 'Prices',
-          body: 'Sets a price that reflects the risk, within the limits of the policy and the regulations.',
+          title: 'Risk assessment',
+          body: 'Weighs a broad set of indicators across several dimensions of a customer’s profile, and brings them into one measure of credit risk.',
         },
         {
-          title: 'Segments',
-          body: 'Groups customers by risk and behaviour, so each one gets a suitable offer.',
+          title: 'Affordability',
+          body: 'Tests whether the customer can carry the new repayments alongside existing commitments and living costs.',
         },
         {
-          title: 'Sets limits',
-          body: 'Works out how much a customer can borrow and afford to repay.',
+          title: 'Segmentation and pricing',
+          body: 'Places each customer in a risk segment and sets the price, within the limits of the policy and the regulations.',
         },
         {
-          title: 'Decides',
-          body: 'Approves, declines or refers each application, and records the reasons.',
+          title: 'Limit management',
+          body: 'Matches the credit limit to the customer’s risk and capacity, and reviews it as the relationship develops.',
         },
         {
-          title: 'Learns',
-          body: 'Compares its scores with actual repayments, so we can keep improving the model.',
+          title: 'Performance feedback',
+          body: 'Compares expected risk with actual repayments, so the model can be tested and recalibrated.',
         },
       ],
+      principlesTitle: 'Built for control',
+      principles: [
+        {
+          title: 'Consistent',
+          body: 'The same rules apply to every application, with no manual shortcuts.',
+        },
+        {
+          title: 'Explainable',
+          body: 'Each decision can be traced back to the reasons behind it.',
+        },
+        {
+          title: 'Adaptable',
+          body: 'Calibrated to each market, product and partner policy.',
+        },
+        {
+          title: 'Monitored',
+          body: 'Results are tracked, and the model is reviewed on a regular schedule.',
+        },
+      ],
+      note: 'Our scoring model is proprietary, so we do not publish its factors or weightings.',
     },
     scoring: {
       title: 'Credit Scoring Services',
@@ -196,11 +212,11 @@ export const en: TranslationContent = {
       items: [
         {
           title: 'Scorecard design',
-          body: 'We build a scorecard around your product, your customers and your appetite for risk, with a clear reason behind every point.',
+          body: 'We build a scorecard around your product, your customers and your appetite for risk, with clear reasoning behind every score.',
         },
         {
           title: 'Data assessment',
-          body: 'We bring credit bureau, income and employment details together into one view of each applicant.',
+          body: 'We bring data from several sources together into one reliable view of each applicant.',
         },
         {
           title: 'Integration',

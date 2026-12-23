@@ -100,7 +100,11 @@ export interface TranslationContent {
       coreLabel: string;
       outputsTitle: string;
       outputs: string[];
-      capabilities: ServiceItem[];
+      stagesTitle: string;
+      stages: ServiceItem[];
+      principlesTitle: string;
+      principles: ServiceItem[];
+      note: string;
     };
     scoring: {
       title: string;

@@ -1,11 +1,11 @@
 import {
-  BadgeCheck,
   Check,
   Gauge,
   Plus,
   RefreshCw,
+  Scale,
+  ShieldCheck,
   SlidersHorizontal,
-  Tag,
   Users,
 } from 'lucide-react';
 import { motion } from 'motion/react';
@@ -21,7 +21,7 @@ import { TranslationContent } from '../i18n/translations';
 
 type WhatWeDoText = TranslationContent['whatWeDo'];
 
-const CAPABILITY_ICONS = [Gauge, Tag, Users, SlidersHorizontal, BadgeCheck, RefreshCw];
+const STAGE_ICONS = [ShieldCheck, Gauge, Scale, Users, SlidersHorizontal, RefreshCw];
 
 function LendingSection({ t }: { t: WhatWeDoText['lending'] }) {
   return (
@@ -106,23 +106,44 @@ function EngineSection({ t }: { t: WhatWeDoText['engine'] }) {
           <DecisionEngineDiagram t={t} />
         </motion.div>
 
-        <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {t.capabilities.map((item, index) => {
-            const Icon = CAPABILITY_ICONS[index % CAPABILITY_ICONS.length];
+        <h3 className="mt-16 text-xs font-semibold tracking-wider text-[#C8A96E] sm:text-sm">
+          {t.stagesTitle}
+        </h3>
+        <ol className="mt-5 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          {t.stages.map((stage, index) => {
+            const Icon = STAGE_ICONS[index % STAGE_ICONS.length];
             return (
-              <motion.article
-                key={item.title}
+              <motion.li
+                key={stage.title}
                 {...fadeUp}
                 transition={{ duration: 0.5, delay: index * 0.04, ease: EASE }}
                 className="rounded border border-[#F7F5F0]/12 bg-[#0E1420] p-7"
               >
-                <Icon className="h-6 w-6 text-[#C8A96E]" aria-hidden="true" />
-                <h3 className="font-editorial mt-4 text-2xl font-semibold">{item.title}</h3>
-                <p className="mt-2 text-sm leading-relaxed text-[#F7F5F0]/75">{item.body}</p>
-              </motion.article>
+                <div aria-hidden="true" className="flex items-center justify-between">
+                  <Icon className="h-6 w-6 text-[#C8A96E]" />
+                  <span className="font-editorial text-2xl font-semibold text-[#C8A96E]/60">
+                    {index + 1}
+                  </span>
+                </div>
+                <h4 className="font-editorial mt-4 text-2xl font-semibold">{stage.title}</h4>
+                <p className="mt-2 text-sm leading-relaxed text-[#F7F5F0]/75">{stage.body}</p>
+              </motion.li>
             );
           })}
-        </div>
+        </ol>
+
+        <h3 className="mt-16 text-xs font-semibold tracking-wider text-[#C8A96E] sm:text-sm">
+          {t.principlesTitle}
+        </h3>
+        <ul className="mt-5 grid gap-x-8 gap-y-8 border-t border-[#F7F5F0]/15 pt-8 sm:grid-cols-2 lg:grid-cols-4">
+          {t.principles.map((item) => (
+            <li key={item.title}>
+              <h4 className="font-editorial text-2xl font-semibold">{item.title}</h4>
+              <p className="mt-2 text-sm leading-relaxed text-[#F7F5F0]/75">{item.body}</p>
+            </li>
+          ))}
+        </ul>
+        <p className="mt-10 text-sm leading-relaxed text-[#F7F5F0]/65">{t.note}</p>
       </div>
     </section>
   );
