@@ -37,9 +37,10 @@ export function DecisionEngineDiagram({ t }: DecisionEngineDiagramProps) {
           aria-hidden="true"
           className="engine-ring absolute inset-0 rounded-full border border-dashed border-[#C8A96E]/60"
         />
+        <div aria-hidden="true" className="engine-pulse absolute inset-4 rounded-full" />
         <div
           aria-hidden="true"
-          className="absolute inset-4 rounded-full border border-[#C8A96E]/30 bg-gradient-to-br from-[#1A2233] to-[#0B0F17]"
+          className="engine-core absolute inset-4 rounded-full border border-[#C8A96E]/30 bg-gradient-to-br from-[#1A2233] to-[#0B0F17]"
         />
         <div className="relative px-8 text-center">
           <Cpu className="mx-auto h-9 w-9 text-[#C8A96E]" aria-hidden="true" />
