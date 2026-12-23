@@ -1,16 +1,5 @@
 export type Language = 'en' | 'ar';
 
-export interface PillarContent {
-  index: string;
-  id: 'scoring' | 'planning' | 'liquidity' | 'holding';
-  title: string;
-  subtitle: string;
-  summary: string;
-  description: string;
-  capabilities: string[];
-  imageAlt: string;
-}
-
 export interface PageMeta {
   title: string;
   description: string;
@@ -26,7 +15,6 @@ export interface TranslationContent {
   nav: {
     homeLabel: string;
     whatWeDo: string;
-    activities: string;
     governance: string;
     team: string;
     contact: string;
@@ -58,12 +46,6 @@ export interface TranslationContent {
       lendingBody: string;
       scoringTitle: string;
       scoringBody: string;
-    };
-    activities: {
-      kicker: string;
-      title: string;
-      intro: string;
-      linkLabel: string;
     };
   };
   leadership: {
@@ -126,38 +108,18 @@ export interface TranslationContent {
     ctaTitle: string;
     ctaBody: string;
   };
-  pillars: {
-    meta: PageMeta;
-    sectionKicker: string;
-    sectionTitle: string;
-    sectionIntro: string;
-    items: PillarContent[];
-    flow: {
-      title: string;
-      intro: string;
-      steps: ServiceItem[];
-    };
-  };
   adgm: {
     meta: PageMeta;
     sectionKicker: string;
     sectionTitle: string;
     sectionIntro: string;
-    imageAlt: string;
-    imageCaption: string;
     entityCardTitle: string;
     entityRows: {
       label: string;
       value: string;
     }[];
     disciplinesTitle: string;
-    disciplines: {
-      id: string;
-      index: string;
-      title: string;
-      summary: string;
-      points: string[];
-    }[];
+    disciplines: ServiceItem[];
   };
   contact: {
     meta: PageMeta;

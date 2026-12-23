@@ -4,7 +4,6 @@ import { TranslationContent } from '../i18n/translations';
 export const PAGE_PATHS = {
   home: '/',
   whatWeDo: '/what-we-do/',
-  activities: '/activities/',
   governance: '/governance/',
   team: '/team/',
   contact: '/contact/',
@@ -13,7 +12,7 @@ export const PAGE_PATHS = {
 export type SitePage = keyof typeof PAGE_PATHS;
 
 /** Pages listed in the header and the footer, in order. */
-const MENU_PAGES = ['whatWeDo', 'activities', 'governance', 'team', 'contact'] as const;
+const MENU_PAGES = ['whatWeDo', 'governance', 'team', 'contact'] as const;
 
 export function getMenuLinks(t: TranslationContent['nav'], currentPage: SitePage) {
   return MENU_PAGES.map((page) => ({
@@ -25,7 +24,7 @@ export function getMenuLinks(t: TranslationContent['nav'], currentPage: SitePage
 
 /** Old one-page links (for example /#contact) and the page each section moved to. */
 export const MOVED_SECTIONS: Record<string, string> = {
-  '#activities': PAGE_PATHS.activities,
+  '#activities': PAGE_PATHS.whatWeDo,
   '#adgm-presence': PAGE_PATHS.governance,
   '#governance': PAGE_PATHS.governance,
   '#contact': PAGE_PATHS.contact,

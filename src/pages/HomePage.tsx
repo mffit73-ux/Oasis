@@ -1,6 +1,5 @@
 import { ContactCta } from '../components/ContactCta';
 import { HeroSection } from '../components/HeroSection';
-import { HomeActivities } from '../components/HomeActivities';
 import { HomeServices } from '../components/HomeServices';
 import { LeadershipStrip } from '../components/LeadershipStrip';
 import { LocationBand } from '../components/LocationBand';
@@ -18,7 +17,6 @@ export function HomePage() {
             engine={t.whatWeDo.engine}
             lang={lang}
           />
-          <HomeActivities t={t.home.activities} pillars={t.pillars.items} lang={lang} />
           <LeadershipStrip t={t.leadership} portraitAlt={t.team.portraitAlt} lang={lang} />
           <LocationBand t={t.location} address={t.footer.addressShort} />
           <ContactCta t={t.cta} lang={lang} />

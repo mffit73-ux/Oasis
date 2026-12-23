@@ -10,7 +10,6 @@ export const en: TranslationContent = {
   nav: {
     homeLabel: 'OASIS FINTECH HOLDINGS LTD Home',
     whatWeDo: 'What We Do',
-    activities: 'Core Activities',
     governance: 'ADGM & Governance',
     team: 'Meet the Team',
     contact: 'Contact',
@@ -56,12 +55,6 @@ export const en: TranslationContent = {
       scoringTitle: 'Credit Scoring Services',
       scoringBody:
         'Our decision engine assesses, prices and segments customers, as part of our lending service or on its own.',
-    },
-    activities: {
-      kicker: 'Core Activities',
-      title: 'Credit scoring, on a sound financial base',
-      intro: 'We score and decide for lenders, and we run our own finances with the same care.',
-      linkLabel: 'Explore our core activities',
     },
   },
   leadership: {
@@ -281,114 +274,16 @@ export const en: TranslationContent = {
     ctaBody:
       'If you are a bank or a licensed financial institution, tell us what you want to offer and we will explain how we can support it.',
   },
-  pillars: {
-    meta: {
-      title: 'Core Activities | OASIS FINTECH HOLDINGS LTD',
-      description:
-        'The core activities of OASIS FINTECH HOLDINGS LTD and its group: credit scoring and decisioning, treasury planning, cash and liquidity management, and holding company activities.',
-    },
-    sectionKicker: 'Business Activities',
-    sectionTitle: 'Core Activities',
-    sectionIntro:
-      'Credit scoring is at the centre of our work with lenders. Treasury planning, liquidity management and long-term ownership give that work a sound financial base.',
-    items: [
-      {
-        index: '01',
-        id: 'scoring',
-        title: 'Credit Scoring and Decisioning',
-        subtitle: 'Scorecards · Decisions · Monitoring',
-        summary:
-          'We build and run the scoring models and decision engine that lenders use to assess, price and segment their customers.',
-        description:
-          'Our scoring works inside our lending service, or on its own with a lender’s existing process. Each model is calibrated to the market, the product and the lender’s own policy.',
-        capabilities: [
-          'Scorecards designed around the product and its customers',
-          'Automated decisions, with the reasons recorded',
-          'Regular checks of the scores against actual repayments',
-        ],
-        imageAlt: 'Steel and glass office tower seen from below at sunset',
-      },
-      {
-        index: '02',
-        id: 'planning',
-        title: 'Treasury Planning and Operations',
-        subtitle: 'Forecasting · Funding · Controls',
-        summary: 'We plan ahead, so that funding is in place before it is needed.',
-        description:
-          'We forecast cash flows over the medium and long term, match funding to what the group has to pay, and run daily treasury operations under written procedures.',
-        capabilities: [
-          'Cash flow and payment forecasts',
-          'Oversight of payments and settlements',
-          'Funding planned across the group’s companies',
-        ],
-        imageAlt: 'City skyline around a bay at night',
-      },
-      {
-        index: '03',
-        id: 'liquidity',
-        title: 'Treasury Cash and Liquidity Management',
-        subtitle: 'Cash · Reserves · Exposure',
-        summary: 'We keep enough cash available to meet every commitment on time.',
-        description:
-          'We follow cash positions across the group, hold reserves, and limit how much we place with any one bank or counterparty.',
-        capabilities: [
-          'One view of cash across the group',
-          'Reserves and working capital kept under review',
-          'Limits on exposure to each counterparty',
-        ],
-        imageAlt: 'Glass office towers beside the water at dusk',
-      },
-      {
-        index: '04',
-        id: 'holding',
-        title: 'Activities of Holding Companies',
-        subtitle: 'Ownership · Capital · Oversight',
-        summary: 'We own and oversee businesses for the long term.',
-        description:
-          'OASIS FINTECH HOLDINGS LTD holds the group’s investments, decides where capital goes, and sets the reporting standards its companies follow.',
-        capabilities: [
-          'Long-term investment and ownership',
-          'Oversight of group companies',
-          'Shared reporting standards',
-        ],
-        imageAlt: 'Bright stone lobby of an office building with a curved staircase',
-      },
-    ],
-    flow: {
-      title: 'How we manage our finances',
-      intro: 'Treasury, liquidity and ownership work as one cycle that supports the lending.',
-      steps: [
-        {
-          title: 'Plan',
-          body: 'We forecast the cash that will come in and go out.',
-        },
-        {
-          title: 'Fund',
-          body: 'We match funding to those needs and keep reserves in place.',
-        },
-        {
-          title: 'Monitor',
-          body: 'We watch cash and exposure across the group.',
-        },
-        {
-          title: 'Report',
-          body: 'We review the results and use them in the next plan.',
-        },
-      ],
-    },
-  },
   adgm: {
     meta: {
       title: 'ADGM & Governance | OASIS FINTECH HOLDINGS LTD',
       description:
-        'Where OASIS FINTECH HOLDINGS LTD is registered in Abu Dhabi Global Market (ADGM), and how it governs credit decisions, risk and capital.',
+        'Where OASIS FINTECH HOLDINGS LTD is registered in Abu Dhabi Global Market (ADGM), and how the company is run.',
     },
     sectionKicker: 'ADGM & Governance',
     sectionTitle: 'Based in Abu Dhabi Global Market',
     sectionIntro:
-      'OASIS FINTECH HOLDINGS LTD is registered in ADGM, the international financial centre in Abu Dhabi. Clear rules guide how we make credit decisions, manage risk and look after capital.',
-    imageAlt: 'City skyline around a bay at night',
-    imageCaption: 'Sky Tower, Al Reem Island · Abu Dhabi Global Market (ADGM)',
+      'OASIS FINTECH HOLDINGS LTD is registered in ADGM, the international financial centre in Abu Dhabi.',
     entityCardTitle: 'Company Details',
     entityRows: [
       {
@@ -416,47 +311,16 @@ export const en: TranslationContent = {
     disciplinesTitle: 'How we run the company',
     disciplines: [
       {
-        id: 'credit',
-        index: '01',
         title: 'Credit decisions',
-        summary:
-          'Our credit scoring follows written policies that the licensed partner approves, and it treats every application the same way.',
-        points: [
-          'The reasons behind each decision are recorded',
-          'Scoring results are compared with actual repayments',
-        ],
+        body: 'They follow written policies that our licensed partner approves, and the reasons are recorded.',
       },
       {
-        id: 'governance',
-        index: '02',
-        title: 'Governance and controls',
-        summary:
-          'Responsibilities are clearly separated, and approval limits are set out in writing, in line with ADGM company requirements.',
-        points: [
-          'Transactions get a second review before they go ahead',
-          'Company records and filings are kept up to date',
-        ],
+        title: 'Controls',
+        body: 'Responsibilities are separated, and transactions get a second review.',
       },
       {
-        id: 'risk',
-        index: '03',
         title: 'Financial risk',
-        summary:
-          'We keep cash in reserve, avoid relying too much on any one counterparty, and review our exposure regularly.',
-        points: [
-          'Counterparties are checked before we work with them',
-          'Reserves are tested against difficult conditions',
-        ],
-      },
-      {
-        id: 'efficiency',
-        index: '04',
-        title: 'Use of capital',
-        summary: 'We put capital to work where it is needed, and keep enough aside to stay safe.',
-        points: [
-          'One view of cash across the group',
-          'Long-term capital and short-term cash planned together',
-        ],
+        body: 'We keep cash in reserve and limit our exposure to any one counterparty.',
       },
     ],
   },

@@ -1,5 +1,4 @@
 import { motion } from 'motion/react';
-import { useState } from 'react';
 import { CORPORATE_EMAIL } from '../config/corporate';
 import { TranslationContent } from '../i18n/translations';
 
@@ -8,8 +7,6 @@ interface AdgmPresenceSectionProps {
 }
 
 export function AdgmPresenceSection({ t }: AdgmPresenceSectionProps) {
-  const [selectedDiscipline, setSelectedDiscipline] = useState<string>(t.disciplines[0].id);
-
   return (
     <section className="relative border-t border-[#F7F5F0]/10 bg-[#0B0F17] text-[#F7F5F0]">
       {/* Institutional Profile & Operating Principles */}
@@ -66,52 +63,18 @@ export function AdgmPresenceSection({ t }: AdgmPresenceSectionProps) {
               {t.disciplinesTitle}
             </h2>
 
-            <div className="mt-5 space-y-4">
-              {t.disciplines.map((item) => {
-                const isFocused = selectedDiscipline === item.id;
-                return (
-                  <div
-                    key={item.id}
-                    role="button"
-                    tabIndex={0}
-                    onClick={() => setSelectedDiscipline(item.id)}
-                    onKeyDown={(e) => {
-                      if (e.key === 'Enter' || e.key === ' ') {
-                        e.preventDefault();
-                        setSelectedDiscipline(item.id);
-                      }
-                    }}
-                    aria-expanded={isFocused}
-                    className={`cursor-pointer rounded border p-6 transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#C8A96E] ${
-                      isFocused
-                        ? 'border-[#C8A96E]/60 bg-[#131B2A]'
-                        : 'border-[#F7F5F0]/12 bg-[#0E1420] hover:border-[#F7F5F0]/25'
-                    }`}
-                  >
-                    <div className="flex items-baseline gap-4">
-                      <span className="font-editorial text-2xl font-semibold text-[#C8A96E]">
-                        {item.index}
-                      </span>
-                      <h3 className="font-editorial text-xl font-semibold text-[#F7F5F0] sm:text-2xl">
-                        {item.title}
-                      </h3>
-                    </div>
-
-                    <p className="mt-2.5 text-sm leading-relaxed text-[#F7F5F0]/80">
-                      {item.summary}
-                    </p>
-
-                    <div className="mt-4 grid gap-3 border-t border-[#F7F5F0]/10 pt-4 sm:grid-cols-2 sm:gap-5">
-                      {item.points.map((pt) => (
-                        <p key={pt} className="text-xs leading-relaxed text-[#F7F5F0]/65">
-                          {pt}
-                        </p>
-                      ))}
-                    </div>
-                  </div>
-                );
-              })}
-            </div>
+            <dl className="mt-3 divide-y divide-[#F7F5F0]/12">
+              {t.disciplines.map((item) => (
+                <div key={item.title} className="py-6">
+                  <dt className="font-editorial text-2xl font-semibold text-[#F7F5F0]">
+                    {item.title}
+                  </dt>
+                  <dd className="mt-2 text-sm leading-relaxed text-[#F7F5F0]/80 sm:text-base">
+                    {item.body}
+                  </dd>
+                </div>
+              ))}
+            </dl>
           </motion.div>
         </div>
       </div>

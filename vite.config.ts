@@ -39,7 +39,6 @@ export default defineConfig(() => {
         input: {
           main: path.resolve(__dirname, 'index.html'),
           whatWeDo: path.resolve(__dirname, 'what-we-do/index.html'),
-          activities: path.resolve(__dirname, 'activities/index.html'),
           governance: path.resolve(__dirname, 'governance/index.html'),
           team: path.resolve(__dirname, 'team/index.html'),
           contact: path.resolve(__dirname, 'contact/index.html'),
