@@ -2,14 +2,13 @@ export type Language = 'en' | 'ar';
 
 export interface PillarContent {
   index: string;
-  id: 'planning' | 'liquidity' | 'holding';
+  id: 'scoring' | 'planning' | 'liquidity' | 'holding';
   title: string;
   subtitle: string;
   summary: string;
   description: string;
   capabilities: string[];
   imageAlt: string;
-  imageCaption: string;
 }
 
 export interface PageMeta {

@@ -1,16 +1,17 @@
 import { Check } from 'lucide-react';
 import { motion } from 'motion/react';
 import { IMAGES } from '../config/images';
-import { TranslationContent } from '../i18n/translations';
+import { PillarContent, TranslationContent } from '../i18n/translations';
 import { EditorialImage } from './EditorialImage';
 
 interface CorePillarsSectionProps {
   t: TranslationContent['pillars'];
 }
 
-export const PILLAR_IMAGES: Record<'planning' | 'liquidity' | 'holding', string> = {
-  planning: IMAGES.boardroom,
-  liquidity: IMAGES.tower,
+export const PILLAR_IMAGES: Record<PillarContent['id'], string> = {
+  scoring: IMAGES.tower,
+  planning: IMAGES.waterfront,
+  liquidity: IMAGES.skyline,
   holding: IMAGES.atrium,
 };
 
@@ -48,9 +49,6 @@ export function CorePillarsSection({ t }: CorePillarsSectionProps) {
                         className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]"
                       />
                     </div>
-                    <figcaption className="font-editorial mt-3 text-xs italic text-[#0B0F17]/60 sm:text-sm">
-                      {pillar.imageCaption}
-                    </figcaption>
                   </figure>
                 </div>
 

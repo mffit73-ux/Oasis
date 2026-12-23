@@ -12,7 +12,7 @@ interface HomeActivitiesProps {
   lang: Language;
 }
 
-/** Home page summary of the three core activities. */
+/** Home page summary of the core activities. */
 export function HomeActivities({ t, pillars, lang }: HomeActivitiesProps) {
   const DirectionalArrow = lang === 'ar' ? ArrowLeft : ArrowRight;
 
@@ -37,7 +37,7 @@ export function HomeActivities({ t, pillars, lang }: HomeActivitiesProps) {
           </p>
         </motion.div>
 
-        <div className="mt-12 grid gap-8 md:grid-cols-3">
+        <div className="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
           {pillars.map((pillar, index) => (
             <motion.article
               key={pillar.id}
@@ -51,7 +51,7 @@ export function HomeActivities({ t, pillars, lang }: HomeActivitiesProps) {
                   className="h-full w-full object-cover"
                 />
               </div>
-              <h3 className="font-editorial mt-5 text-2xl font-semibold tracking-tight">
+              <h3 className="font-editorial mt-5 text-xl font-semibold tracking-tight">
                 {pillar.title}
               </h3>
               <p className="mt-2.5 text-sm leading-relaxed text-[#0B0F17]/75">{pillar.summary}</p>

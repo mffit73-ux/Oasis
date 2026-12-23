@@ -3,9 +3,9 @@ import { TranslationContent } from './types';
 
 export const en: TranslationContent = {
   meta: {
-    title: 'OASIS FINTECH HOLDINGS LTD | ADGM Treasury & Holding Operations',
+    title: 'OASIS FINTECH HOLDINGS LTD | Lending as a Service & Credit Scoring',
     description:
-      'OASIS FINTECH HOLDINGS LTD — A Private Company Limited By Shares established in Abu Dhabi Global Market (ADGM), dedicated to treasury planning and operations, cash and liquidity management, and holding company activities.',
+      'Oasis provides lending as a service and credit scoring to licensed banks and financial institutions. OASIS FINTECH HOLDINGS LTD is a private company in Abu Dhabi Global Market (ADGM).',
   },
   nav: {
     homeLabel: 'OASIS FINTECH HOLDINGS LTD Home',
@@ -14,55 +14,53 @@ export const en: TranslationContent = {
     governance: 'ADGM & Governance',
     team: 'Meet the Team',
     contact: 'Contact',
-    cta: 'Corporate Inquiry',
+    cta: 'Talk to Us',
     langToggleAria: 'Switch language to Arabic',
     menuOpenAria: 'Open navigation menu',
     menuCloseAria: 'Close navigation menu',
   },
   hero: {
-    kicker: 'Abu Dhabi Global Market (ADGM) · Private Company Limited By Shares',
-    headline: 'Institutional Treasury & Holding Stewardship',
+    kicker: 'Lending as a Service · Credit Scoring',
+    headline: 'Lending and credit scoring for licensed institutions',
     subheadline:
-      'OASIS FINTECH HOLDINGS LTD anchors disciplined treasury planning, cash and liquidity management, and holding company governance from Sky Tower on Al Reem Island, Abu Dhabi.',
-    primaryCta: 'Corporate Inquiry',
+      'Oasis sets up the policies, scores every applicant and manages each loan until it is settled, so banks and financial institutions can offer credit without building it all themselves.',
+    primaryCta: 'Talk to Us',
     secondaryCta: 'See What We Do',
-    directEmailLabel: 'Direct Desk',
+    directEmailLabel: 'Email',
     facts: [
       {
-        label: 'Jurisdiction',
+        label: 'Based in',
         value: 'Abu Dhabi Global Market (ADGM)',
       },
       {
-        label: 'Legal Structure',
+        label: 'Company type',
         value: 'Private Company Limited By Shares',
       },
       {
-        label: 'Registered Premises',
+        label: 'Registered office',
         value: 'Unit 2902, D03 & D04, 29th Floor, Sky Tower, Al Reem Island',
       },
     ],
-    imageAlt:
-      'Contemporary glass financial towers along the Al Reem Island waterfront in Abu Dhabi at twilight',
+    imageAlt: 'Glass office towers beside the water at dusk',
   },
   home: {
     services: {
       kicker: 'What We Do',
-      title: 'We run lending from the first policy to the final settlement',
+      title: 'Lending, from the first policy to the final settlement',
       intro:
         'Licensed banks and financial institutions work with us to offer credit without building a lending operation of their own.',
       linkLabel: 'See how it works',
       lendingTitle: 'Lending as a Service',
       lendingBody:
-        'We set up the policies, assess every application, and look after each loan until it is settled.',
+        'We set up the policies, assess every application, finance loan amounts and look after each loan until it is settled.',
       scoringTitle: 'Credit Scoring Services',
       scoringBody:
         'Our decision engine assesses, prices and segments customers, as part of our lending service or on its own.',
     },
     activities: {
       kicker: 'Core Activities',
-      title: 'The financial discipline behind the lending',
-      intro:
-        'Careful planning, well-managed liquidity and long-term ownership keep the company steady.',
+      title: 'Credit scoring, on a sound financial base',
+      intro: 'We score and decide for lenders, and we run our own finances with the same care.',
       linkLabel: 'Explore our core activities',
     },
   },
@@ -83,12 +81,12 @@ export const en: TranslationContent = {
     meta: {
       title: 'What We Do | OASIS FINTECH HOLDINGS LTD',
       description:
-        'OASIS FINTECH HOLDINGS LTD provides lending as a service and credit scoring services to licensed banks and financial institutions.',
+        'Oasis provides lending as a service and credit scoring to licensed banks and financial institutions, from credit policy to final settlement.',
     },
     kicker: 'Our Services',
     title: 'What We Do',
     intro:
-      'We take care of lending for licensed banks and financial institutions. We set up the policies, make the credit decisions with our own engine, and manage every loan until it is settled.',
+      'We take care of lending for licensed banks and financial institutions. We set up the policies, make the credit decisions with our own engine, finance loan amounts ourselves, and manage every loan until it is settled.',
     lending: {
       title: 'Lending as a Service',
       intro:
@@ -112,8 +110,8 @@ export const en: TranslationContent = {
           body: 'Our decision engine assesses each customer, places them in a segment, sets the price and limit, and returns a decision.',
         },
         {
-          title: 'We manage the loan',
-          body: 'Our licensed partner provides the financing, and we keep track of every repayment, reminder and change along the way.',
+          title: 'We fund and manage the loan',
+          body: 'We finance loan amounts ourselves as well as working with partner funds, and we keep track of every repayment, reminder and change along the way.',
         },
         {
           title: 'We see it through to settlement',
@@ -233,13 +231,14 @@ export const en: TranslationContent = {
       intro: 'The licensed institution and Oasis each have a clear role in every partnership.',
       partnerTitle: 'Our licensed partner',
       partner: [
-        'Provides the financing to customers under its own licence',
+        'Offers the loans to customers under its own licence',
         'Approves the policies before lending begins',
         'Carries out the regulated banking services',
       ],
       oasisTitle: 'Oasis',
       oasis: [
         'Sets up the credit, pricing and collections policies',
+        'Finances loan amounts itself, alongside the partner’s own funds',
         'Assesses, prices and segments customers with its decision engine',
         'Manages each loan until settlement and reports on the portfolio',
       ],
@@ -261,6 +260,10 @@ export const en: TranslationContent = {
           body: 'We prepare the policies, and the licensed partner approves them before lending begins.',
         },
         {
+          title: 'Who funds the loans?',
+          body: 'Oasis finances loan amounts itself, and a licensed partner can use its own funds too. Customers always deal with the licensed partner.',
+        },
+        {
           title: 'How does it connect to our systems?',
           body: 'Through an API. Your application sends us the details, and our platform returns the decision.',
         },
@@ -270,7 +273,7 @@ export const en: TranslationContent = {
         },
         {
           title: 'Can I apply to Oasis for a loan?',
-          body: 'No. Customers apply through our licensed partners, who provide the financing.',
+          body: 'No. Customers apply through our licensed partners, who offer the loans under their own licence.',
         },
       ],
     },
@@ -282,86 +285,94 @@ export const en: TranslationContent = {
     meta: {
       title: 'Core Activities | OASIS FINTECH HOLDINGS LTD',
       description:
-        'Treasury planning and operations, cash and liquidity management, and holding company activities at OASIS FINTECH HOLDINGS LTD.',
+        'The core activities of OASIS FINTECH HOLDINGS LTD and its group: credit scoring and decisioning, treasury planning, cash and liquidity management, and holding company activities.',
     },
-    sectionKicker: 'Licensed Business Activities',
-    sectionTitle: 'Three Interlocking Pillars of Financial Discipline',
+    sectionKicker: 'Business Activities',
+    sectionTitle: 'Core Activities',
     sectionIntro:
-      'Every operational workflow at OASIS FINTECH HOLDINGS LTD is structured around three foundational mandates established within Abu Dhabi Global Market.',
+      'Credit scoring is at the centre of our work with lenders. Treasury planning, liquidity management and long-term ownership give that work a sound financial base.',
     items: [
       {
         index: '01',
-        id: 'planning',
-        title: 'Treasury Planning and Operations',
-        subtitle: 'Forecasting · Controls · Settlement Architecture',
+        id: 'scoring',
+        title: 'Credit Scoring and Decisioning',
+        subtitle: 'Scorecards · Decisions · Monitoring',
         summary:
-          'Forward-looking financial modeling, structured treasury execution, and centralized internal controls built for long-term institutional continuity.',
+          'We build and run the scoring models and decision engine that lenders use to assess, price and segment their customers.',
         description:
-          'We maintain rigorous frameworks for medium- and long-horizon treasury planning, aligning funding schedules, obligation matching, and operational execution under verifiable corporate governance.',
+          'Our scoring works inside our lending service, or on its own with a lender’s existing process. Each model is calibrated to the market, the product and the lender’s own policy.',
         capabilities: [
-          'Structured multi-horizon cash-flow and obligation forecasting',
-          'Centralized treasury operating procedures and settlement oversight',
-          'Cross-entity funding alignment and operational risk controls',
+          'Scorecards designed around the product and its customers',
+          'Automated decisions, with the reasons recorded',
+          'Regular checks of the scores against actual repayments',
         ],
-        imageAlt: 'Minimalist executive boardroom and travertine corridor inside a financial tower',
-        imageCaption: 'Fig. 01 — Structured Treasury Planning & Operations',
+        imageAlt: 'Steel and glass office tower seen from below at sunset',
       },
       {
         index: '02',
-        id: 'liquidity',
-        title: 'Treasury Cash and Liquidity Management',
-        subtitle: 'Reserves · Fluidity · Counterparty Discipline',
-        summary:
-          'Active stewardship of cash reserves, liquidity buffers, and working-capital deployment to preserve stability across market cycles.',
+        id: 'planning',
+        title: 'Treasury Planning and Operations',
+        subtitle: 'Forecasting · Funding · Controls',
+        summary: 'We plan ahead, so that funding is in place before it is needed.',
         description:
-          'Liquidity resilience stands at the center of our balance-sheet philosophy. Our cash management discipline calibrates reserve visibility, capital deployment efficiency, and counterparty exposure thresholds.',
+          'We forecast cash flows over the medium and long term, match funding to what the group has to pay, and run daily treasury operations under written procedures.',
         capabilities: [
-          'Consolidated cash visibility and reserve adequacy monitoring',
-          'Disciplined working-capital allocation and liquidity tiering',
-          'Prudent counterparty exposure limits and maturity matching',
+          'Cash flow and payment forecasts',
+          'Oversight of payments and settlements',
+          'Funding planned across the group’s companies',
         ],
-        imageAlt:
-          'Geometric steel and dark glass facade of a modern financial skyscraper catching warm sunset light',
-        imageCaption: 'Fig. 02 — Treasury Cash & Liquidity Management',
+        imageAlt: 'City skyline around a bay at night',
       },
       {
         index: '03',
+        id: 'liquidity',
+        title: 'Treasury Cash and Liquidity Management',
+        subtitle: 'Cash · Reserves · Exposure',
+        summary: 'We keep enough cash available to meet every commitment on time.',
+        description:
+          'We follow cash positions across the group, hold reserves, and limit how much we place with any one bank or counterparty.',
+        capabilities: [
+          'One view of cash across the group',
+          'Reserves and working capital kept under review',
+          'Limits on exposure to each counterparty',
+        ],
+        imageAlt: 'Glass office towers beside the water at dusk',
+      },
+      {
+        index: '04',
         id: 'holding',
         title: 'Activities of Holding Companies',
-        subtitle: 'Ownership · Capital Governance · Continuity',
-        summary:
-          'Long-horizon corporate stewardship, capital structure oversight, and strategic alignment across group participations.',
+        subtitle: 'Ownership · Capital · Oversight',
+        summary: 'We own and oversee businesses for the long term.',
         description:
-          'Operating as a Private Company Limited By Shares in ADGM, OASIS FINTECH HOLDINGS LTD serves as an institutional holding platform dedicated to balance-sheet durability and subsidiary governance.',
+          'OASIS FINTECH HOLDINGS LTD holds the group’s investments, decides where capital goes, and sets the reporting standards its companies follow.',
         capabilities: [
-          'Long-horizon capital allocation and ownership stewardship',
-          'Coordinated subsidiary oversight and institutional reporting standards',
-          'Balance-sheet resilience and structural corporate continuity',
+          'Long-term investment and ownership',
+          'Oversight of group companies',
+          'Shared reporting standards',
         ],
-        imageAlt:
-          'Monolithic limestone and dark marble institutional headquarters atrium bathed in natural light',
-        imageCaption: 'Fig. 03 — Institutional Holding Company Activities',
+        imageAlt: 'Bright stone lobby of an office building with a curved staircase',
       },
     ],
     flow: {
-      title: 'How the three work together',
-      intro: 'Each activity feeds the next, so funding is planned, available and accounted for.',
+      title: 'How we manage our finances',
+      intro: 'Treasury, liquidity and ownership work as one cycle that supports the lending.',
       steps: [
         {
           title: 'Plan',
-          body: 'We forecast cash flows and obligations over several time horizons.',
+          body: 'We forecast the cash that will come in and go out.',
         },
         {
           title: 'Fund',
-          body: 'We match funding to those obligations and keep reserves in place.',
+          body: 'We match funding to those needs and keep reserves in place.',
         },
         {
           title: 'Monitor',
-          body: 'We watch cash positions and counterparty exposure across the group.',
+          body: 'We watch cash and exposure across the group.',
         },
         {
           title: 'Report',
-          body: 'We bring the results together at holding level and feed them into the next plan.',
+          body: 'We review the results and use them in the next plan.',
         },
       ],
     },
@@ -370,23 +381,22 @@ export const en: TranslationContent = {
     meta: {
       title: 'ADGM & Governance | OASIS FINTECH HOLDINGS LTD',
       description:
-        'The registered presence of OASIS FINTECH HOLDINGS LTD in Abu Dhabi Global Market (ADGM) and the governance principles it operates by.',
+        'Where OASIS FINTECH HOLDINGS LTD is registered in Abu Dhabi Global Market (ADGM), and how it governs credit decisions, risk and capital.',
     },
-    sectionKicker: 'ADGM Presence & Operational Discipline',
-    sectionTitle: 'Rooted in Abu Dhabi Global Market',
+    sectionKicker: 'ADGM & Governance',
+    sectionTitle: 'Based in Abu Dhabi Global Market',
     sectionIntro:
-      'Positioned at Sky Tower in Shams Abu Dhabi on Al Reem Island, OASIS FINTECH HOLDINGS LTD pairs common-law regulatory clarity with disciplined treasury and holding governance.',
-    imageAlt:
-      'Wide twilight skyline view of modern financial glass towers overlooking Al Reem Island waterfront in Abu Dhabi',
-    imageCaption: 'Al Reem Island Financial District · Abu Dhabi Global Market (ADGM)',
-    entityCardTitle: 'Corporate Profile & Registered Footing',
+      'OASIS FINTECH HOLDINGS LTD is registered in ADGM, the international financial centre in Abu Dhabi. Clear rules guide how we make credit decisions, manage risk and look after capital.',
+    imageAlt: 'City skyline around a bay at night',
+    imageCaption: 'Sky Tower, Al Reem Island · Abu Dhabi Global Market (ADGM)',
+    entityCardTitle: 'Company Details',
     entityRows: [
       {
-        label: 'Legal Entity Name',
+        label: 'Legal name',
         value: 'OASIS FINTECH HOLDINGS LTD',
       },
       {
-        label: 'Entity Classification',
+        label: 'Company type',
         value: 'Private Company Limited By Shares',
       },
       {
@@ -394,48 +404,58 @@ export const en: TranslationContent = {
         value: 'Abu Dhabi Global Market (ADGM)',
       },
       {
-        label: 'Registered Premises',
+        label: 'Registered office',
         value:
           'Unit 2902, D03 & D04, 29th Floor, Sky Tower, Shams Abu Dhabi, Al Reem Island, Abu Dhabi, UAE',
       },
       {
-        label: 'Official Email',
+        label: 'Email',
         value: CORPORATE_EMAIL,
       },
     ],
-    disciplinesTitle: 'Institutional Operating Principles',
+    disciplinesTitle: 'How we run the company',
     disciplines: [
       {
-        id: 'governance',
+        id: 'credit',
         index: '01',
-        title: 'Structured Governance',
+        title: 'Credit decisions',
         summary:
-          'Clear separation of treasury oversight, authorization thresholds, and holding-level accountability aligned with ADGM corporate standards.',
+          'Our credit scoring follows written policies that the licensed partner approves, and it treats every application the same way.',
         points: [
-          'Documented internal control matrices and dual-review execution',
-          'Transparent corporate record-keeping and statutory compliance',
+          'The reasons behind each decision are recorded',
+          'Scoring results are compared with actual repayments',
+        ],
+      },
+      {
+        id: 'governance',
+        index: '02',
+        title: 'Governance and controls',
+        summary:
+          'Responsibilities are clearly separated, and approval limits are set out in writing, in line with ADGM company requirements.',
+        points: [
+          'Transactions get a second review before they go ahead',
+          'Company records and filings are kept up to date',
         ],
       },
       {
         id: 'risk',
-        index: '02',
-        title: 'Risk & Counterparty Discipline',
+        index: '03',
+        title: 'Financial risk',
         summary:
-          'Conservative liquidity buffering, concentration thresholds, and continuous exposure assessment across cash and operational obligations.',
+          'We keep cash in reserve, avoid relying too much on any one counterparty, and review our exposure regularly.',
         points: [
-          'Prudent counterparty vetting and maturity profile monitoring',
-          'Resilience-tested liquidity reserves for uninterrupted readiness',
+          'Counterparties are checked before we work with them',
+          'Reserves are tested against difficult conditions',
         ],
       },
       {
         id: 'efficiency',
-        index: '03',
-        title: 'Capital Efficiency',
-        summary:
-          'Coordinated deployment of holding capital and consolidated treasury liquidity to reduce idle drag while preserving core safety margins.',
+        index: '04',
+        title: 'Use of capital',
+        summary: 'We put capital to work where it is needed, and keep enough aside to stay safe.',
         points: [
-          'Centralized treasury visibility across group cash positions',
-          'Disciplined alignment between long-term capital and short-term liquidity',
+          'One view of cash across the group',
+          'Long-term capital and short-term cash planned together',
         ],
       },
     ],
@@ -444,67 +464,59 @@ export const en: TranslationContent = {
     meta: {
       title: 'Contact | OASIS FINTECH HOLDINGS LTD',
       description:
-        'Contact OASIS FINTECH HOLDINGS LTD at Sky Tower, Al Reem Island, Abu Dhabi, or send a corporate inquiry.',
+        'Contact Oasis about lending as a service, credit scoring or corporate matters, at Sky Tower, Al Reem Island, Abu Dhabi.',
     },
-    sectionKicker: 'Institutional Correspondence',
-    sectionTitle: 'Corporate Inquiry',
+    sectionKicker: 'Contact',
+    sectionTitle: 'Talk to Us',
     sectionIntro:
-      'For banking counterparties, institutional partners, and formal corporate correspondence with OASIS FINTECH HOLDINGS LTD, contact our desk directly or submit an inquiry below.',
-    officeHeading: 'Registered ADGM Office',
+      'Ask us about lending as a service, credit scoring or anything else to do with Oasis. Send the form below, or write to us by email.',
+    officeHeading: 'Our Office',
     entityName: 'OASIS FINTECH HOLDINGS LTD',
     legalForm: 'Private Company Limited By Shares',
     jurisdiction: 'Abu Dhabi Global Market (ADGM)',
-    emailLabel: 'Official Corporate Email',
+    emailLabel: 'Email',
     emailValue: CORPORATE_EMAIL,
     sendDirectEmail: `Email ${CORPORATE_EMAIL}`,
     copyEmail: 'Copy Email',
-    copiedEmailToast: `Copied to clipboard: ${CORPORATE_EMAIL}`,
-    addressLabel: 'Registered Address',
+    copiedEmailToast: `Email copied: ${CORPORATE_EMAIL}`,
+    addressLabel: 'Registered office',
     addressFull:
       'Unit 2902, D03 & D04, 29th Floor, Sky Tower, Shams Abu Dhabi, Al Reem Island, Abu Dhabi, UAE',
     copyAddress: 'Copy Address',
-    copiedAddressToast: 'Registered office address copied to clipboard',
-    correspondenceNote: `All inquiries submitted through this portal are routed to ${CORPORATE_EMAIL} for review by the corporate treasury and governance desk in ADGM.`,
+    copiedAddressToast: 'Address copied',
+    correspondenceNote: `Messages sent with this form go to our team at ${CORPORATE_EMAIL}.`,
     form: {
-      heading: 'Direct Inquiry Portal',
-      entityLabel: 'Company / Entity Name',
-      entityPlaceholder: 'e.g., Gulf Institutional Partners Ltd',
-      emailLabel: 'Work Email',
-      emailPlaceholder: 'treasury@organization.com',
-      inquiryTypeLabel: 'Inquiry Classification',
+      heading: 'Send us a message',
+      entityLabel: 'Company name',
+      entityPlaceholder: 'Your company',
+      emailLabel: 'Work email',
+      emailPlaceholder: 'name@company.com',
+      inquiryTypeLabel: 'What is it about?',
       inquiryTypes: [
-        { value: 'Lending as a Service', label: 'Lending as a Service' },
-        { value: 'Credit Scoring Services', label: 'Credit Scoring Services' },
-        { value: 'Treasury Planning & Operations', label: 'Treasury Planning & Operations' },
-        { value: 'Cash & Liquidity Management', label: 'Cash & Liquidity Management' },
-        {
-          value: 'Holding Company & Corporate Affairs',
-          label: 'Holding Company & Corporate Affairs',
-        },
-        {
-          value: 'Banking & Institutional Counterparty',
-          label: 'Banking & Institutional Counterparty',
-        },
+        { value: 'Lending as a Service', label: 'Lending as a service' },
+        { value: 'Credit Scoring', label: 'Credit scoring' },
+        { value: 'Banking and Treasury', label: 'Banking and treasury' },
+        { value: 'Corporate Matters', label: 'Corporate matters' },
+        { value: 'Something Else', label: 'Something else' },
       ],
       messageLabel: 'Message',
-      messagePlaceholder:
-        'Provide brief context regarding your institutional inquiry or correspondence...',
-      submitLabel: 'Send Inquiry',
-      submittingLabel: 'Sending Inquiry...',
+      messagePlaceholder: 'Tell us what you need and how we can help.',
+      submitLabel: 'Send Message',
+      submittingLabel: 'Sending...',
       errors: {
-        entityRequired: 'Please enter your company or institution name.',
-        emailInvalid: 'Please enter a valid corporate email address.',
-        inquiryRequired: 'Please select an inquiry classification.',
-        messageRequired: 'Please include a brief summary of your inquiry (minimum 12 characters).',
+        entityRequired: 'Please enter your company name.',
+        emailInvalid: 'Please enter a valid email address.',
+        inquiryRequired: 'Please choose a subject.',
+        messageRequired: 'Please write a short message (at least 12 characters).',
         submissionFailed:
-          'We could not reach the submission gateway right now. You may send your inquiry directly via email below.',
+          'Your message could not be sent. Please try again, or email us using the link below.',
       },
-      fallbackMailtoLabel: `Open Direct Email to ${CORPORATE_EMAIL}`,
+      fallbackMailtoLabel: `Email ${CORPORATE_EMAIL}`,
       confirmation: {
-        title: 'Corporate Inquiry Dispatched',
-        body: 'Your correspondence has been transmitted successfully for review by OASIS FINTECH HOLDINGS LTD.',
-        sentToLabel: `Routed to ${CORPORATE_EMAIL}`,
-        resetLabel: 'Submit Another Inquiry',
+        title: 'Message sent',
+        body: 'Thank you. Our team will read your message and reply by email.',
+        sentToLabel: `Sent to ${CORPORATE_EMAIL}`,
+        resetLabel: 'Send Another Message',
       },
     },
     topics: {
@@ -520,11 +532,11 @@ export const en: TranslationContent = {
         },
         {
           title: 'Banking and treasury',
-          body: 'Banking relationships, liquidity and institutional counterparties.',
+          body: 'Banking relationships, funding and liquidity.',
         },
         {
           title: 'Corporate matters',
-          body: 'Holding company, governance and formal correspondence.',
+          body: 'Ownership, governance and formal letters.',
         },
       ],
     },
@@ -533,30 +545,29 @@ export const en: TranslationContent = {
     meta: {
       title: 'Meet the Team | OASIS FINTECH HOLDINGS LTD',
       description:
-        'The founders and management team of OASIS FINTECH HOLDINGS LTD: a proven team that built, scaled and exited consumer lending businesses across 12 markets.',
+        'The founders and management team of OASIS FINTECH HOLDINGS LTD: people who have built, grown and sold consumer lending businesses across 12 markets.',
     },
     kicker: 'Leadership',
     title: 'Meet the Team',
     intro:
-      'The founders and senior leadership behind OASIS FINTECH HOLDINGS LTD bring a record of building, scaling and exiting consumer lending businesses across Europe, the Middle East, Asia and Latin America.',
-    imageAlt:
-      'Twilight skyline of financial towers along the Al Reem Island waterfront in Abu Dhabi',
+      'Our founders and senior leaders have built, grown and sold consumer lending businesses across Europe, the Middle East, Asia and Latin America. That experience shapes how we lend and how we score.',
+    imageAlt: 'City skyline around a bay at night',
     portraitAlt: 'Portrait of',
     linkedinLabel: 'LinkedIn',
     emailLabel: 'Email',
   },
   cta: {
-    kicker: 'Institutional Correspondence',
-    title: 'Speak with our team',
-    body: 'For banking counterparties, institutional partners and formal corporate correspondence, contact our desk in ADGM.',
-    button: 'Corporate Inquiry',
+    kicker: 'Contact',
+    title: 'Talk to our team',
+    body: 'Tell us about your lending plans, or ask how our credit scoring could work with your own process.',
+    button: 'Talk to Us',
   },
   footer: {
     entityName: 'OASIS FINTECH HOLDINGS LTD',
     summary:
-      'A Private Company Limited By Shares established in Abu Dhabi Global Market (ADGM), dedicated to treasury planning and operations, cash and liquidity management, and holding company activities.',
-    quickLinksHeading: 'Navigation',
-    contactHeading: 'Direct Correspondence',
+      'Lending as a service and credit scoring for licensed banks and financial institutions, supported by treasury management and long-term ownership.',
+    quickLinksHeading: 'Pages',
+    contactHeading: 'Contact',
     jurisdictionHeading: 'Registered Office',
     jurisdictionText: 'Abu Dhabi Global Market (ADGM) · Private Company Limited By Shares',
     addressShort:

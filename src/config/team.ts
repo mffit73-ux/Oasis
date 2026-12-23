@@ -56,12 +56,12 @@ export const FOUNDERS: TeamGroup = {
   id: 'founders',
   en: {
     title: 'Founders',
-    intro: 'A proven team that built and exited pan-European consumer lending businesses.',
+    intro: 'They built consumer lending businesses across Europe and sold them successfully.',
   },
   ar: {
     title: 'المؤسسون',
     intro:
-      'فريق أثبت كفاءته في تأسيس شركات إقراض استهلاكي على مستوى أوروبا وتطويرها ثم التخارج منها بنجاح.',
+      'أسسا شركات إقراض استهلاكي في أنحاء أوروبا وتخارجا منها بنجاح.',
   },
   members: [
     {
@@ -85,11 +85,11 @@ export const FOUNDERS: TeamGroup = {
 
 export const TRACK_RECORD = {
   en: {
-    title: 'Global Achievements',
+    title: 'Track Record',
     venturesTitle: 'Businesses founded',
   },
   ar: {
-    title: 'إنجازات عالمية',
+    title: 'سجل الإنجازات',
     venturesTitle: 'الشركات المؤسَّسة',
   },
   stats: [
@@ -128,12 +128,12 @@ export const MANAGEMENT: TeamGroup = {
   en: {
     title: 'Management Team',
     intro:
-      'Four senior leaders with extensive experience in fintech lending across emerging markets.',
+      'Four senior leaders with long experience in lending, credit risk and finance.',
   },
   ar: {
     title: 'فريق الإدارة',
     intro:
-      'أربعة من كبار القادة يتمتعون بخبرة واسعة في الإقراض عبر التكنولوجيا المالية في الأسواق الناشئة.',
+      'أربعة من كبار القادة ذوي خبرة طويلة في الإقراض والمخاطر الائتمانية والشؤون المالية.',
   },
   members: [
     {

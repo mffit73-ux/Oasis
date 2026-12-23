@@ -95,10 +95,10 @@ export function ContactSection({ t, lang }: ContactSectionProps) {
 
   const buildMailtoHref = () => {
     const subject = encodeURIComponent(
-      `[OASIS FINTECH HOLDINGS LTD] ${form.inquiryType} — ${form.entityName || 'Corporate Inquiry'}`
+      `[OASIS FINTECH HOLDINGS LTD] ${form.inquiryType} — ${form.entityName || 'Website message'}`
     );
     const body = encodeURIComponent(
-      `Entity: ${form.entityName}\nWork Email: ${form.email}\nClassification: ${form.inquiryType}\n\n${form.message}`
+      `Entity: ${form.entityName}\nWork Email: ${form.email}\nSubject: ${form.inquiryType}\n\n${form.message}`
     );
     return `mailto:${CORPORATE_EMAIL}?subject=${subject}&body=${body}`;
   };
@@ -129,7 +129,7 @@ export function ContactSection({ t, lang }: ContactSectionProps) {
           _replyto: form.email.trim(),
           inquiryType: form.inquiryType,
           message: form.message.trim(),
-          _subject: `Corporate Inquiry (${form.inquiryType}) — ${form.entityName.trim()}`,
+          _subject: `Website message (${form.inquiryType}) — ${form.entityName.trim()}`,
           targetEmail: CORPORATE_EMAIL,
           language: lang,
         }),
@@ -258,7 +258,7 @@ export function ContactSection({ t, lang }: ContactSectionProps) {
             </p>
           </motion.div>
 
-          {/* Right Column: Formspree Corporate Inquiry Form */}
+          {/* Right Column: Formspree Contact Form */}
           <motion.div
             initial={{ opacity: 0, y: 14 }}
             whileInView={{ opacity: 1, y: 0 }}
