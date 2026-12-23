@@ -1,0 +1,14 @@
+{
+  // Cloudflare Workers settings: serves the built pages in dist as a static site.
+  "$schema": "https://unpkg.com/wrangler/config-schema.json",
+  "name": "oasisfintech",
+  "compatibility_date": "2026-12-01",
+  "keep_vars": true,
+  "observability": { "enabled": true },
+  "build": { "command": "npm run build" },
+  "assets": {
+    "directory": "./dist",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "single-page-application"
+  }
+}
