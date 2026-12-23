@@ -201,7 +201,6 @@ export const en: TranslationContent = {
           body: 'Results are tracked, and the model is reviewed on a regular schedule.',
         },
       ],
-      note: 'Our scoring model is proprietary, so we do not publish its factors or weightings.',
     },
     scoring: {
       title: 'Credit Scoring Services',

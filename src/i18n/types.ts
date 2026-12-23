@@ -103,7 +103,6 @@ export interface TranslationContent {
       stages: ServiceItem[];
       principlesTitle: string;
       principles: ServiceItem[];
-      note: string;
     };
     scoring: {
       title: string;

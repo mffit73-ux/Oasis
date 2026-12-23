@@ -143,7 +143,6 @@ function EngineSection({ t }: { t: WhatWeDoText['engine'] }) {
             </li>
           ))}
         </ul>
-        <p className="mt-10 text-sm leading-relaxed text-[#F7F5F0]/65">{t.note}</p>
       </div>
     </section>
   );
